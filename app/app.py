@@ -1,4 +1,10 @@
+"""ScoutVision AI — football recruitment intelligence dashboard.
+
+Drop-in replacement for FootballScoutingAI/app/app.py.
+Uses the repository's processed 2023/24 Premier League CSV unchanged.
+"""
 from pathlib import Path
+import textwrap
 
 import numpy as np
 import pandas as pd
@@ -8,599 +14,579 @@ import streamlit as st
 from sklearn.metrics.pairwise import cosine_similarity
 from sklearn.preprocessing import StandardScaler
 
-
 st.set_page_config(
-    page_title="ScoutVision | Recruitment intelligence",
-    page_icon=":material/sports_soccer:",
+    page_title="ScoutVision AI | Football Recruitment Intelligence",
+    page_icon="⚽",
     layout="wide",
     initial_sidebar_state="expanded",
 )
 
+# The reference dashboards use warm ivory panels, chocolate-brown plots,
+# champagne-gold accents, a narrow left navigation rail and a top filter row.
+# This is intentionally an original football-specific interpretation.
+BROWN = "#68401E"
+COPPER = "#A66C34"
+GOLD = "#D9A86A"
+CREAM = "#F4E9D9"
+IVORY = "#FFFAF2"
+INK = "#34271F"
+MUTED = "#806E5C"
+LINE = "#E1CCB2"
+
+st.markdown("""
+<style>
+.stApp {
+  background: radial-gradient(circle at 90% 0%, rgba(204,160,104,.20), transparent 35%),
+              linear-gradient(130deg, #f1e1ca 0%, #f8f1e6 53%, #ecdbc3 100%);
+  color: #34271f;
+}
+.block-container {max-width: 1480px; padding-top: 1.1rem; padding-bottom: 2rem;}
+section[data-testid="stSidebar"] {
+  background: linear-gradient(180deg,#ead0ad,#f8ead8 52%,#e9d2b4);
+  border-right: 2px solid #c7a47a;
+}
+section[data-testid="stSidebar"] * {color: #382617;}
+section[data-testid="stSidebar"] [role="radiogroup"] label {
+  border: 1px solid #dfbf97; border-radius: 10px;
+  background: rgba(255,250,244,.60); margin-bottom: .32rem;
+  padding: .36rem .6rem;
+}
+section[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+  background: #68401e; border-color: #68401e;
+}
+section[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) * {color: white !important;}
+h1,h2,h3,h4,p,[data-testid="stMarkdownContainer"] {color:#34271f;}
+h1 {font-size: 1.65rem !important; font-weight: 800 !important;}
+h2 {font-size: 1.25rem !important;}
+h3 {font-size: 1.05rem !important;}
+[data-testid="stVerticalBlockBorderWrapper"] {
+  border: 1px solid #dfc7a8 !important; border-radius: 16px !important;
+  background: rgba(255,251,245,.90);
+  box-shadow: 0 6px 18px rgba(93,58,29,.06);
+}
+[data-testid="stMetric"] {
+  border-radius: 13px; border: 1px solid #e1c9a9;
+  background: #fffaf2; padding: .95rem 1.05rem;
+  box-shadow: inset 0 5px 0 #a87543;
+}
+[data-testid="stMetricLabel"] {color:#725a44 !important; font-weight:650;}
+[data-testid="stMetricValue"] {color:#593719 !important; font-weight:800;}
+[data-testid="stMetricDelta"] {color:#806e5c !important;}
+div[data-baseweb="select"] > div, [data-testid="stNumberInput"] input,
+[data-testid="stTextInput"] input {background:#fffaf2 !important; color:#34271f !important; border-color:#d5b994 !important;}
+.stButton > button[kind="primary"], [data-testid="stFormSubmitButton"] button {
+  background:#68401e !important; border:1px solid #68401e !important; color:#fffaf2 !important;
+  border-radius:10px !important; font-weight:700 !important;
+}
+.stButton > button {border-color:#c69f73; border-radius:10px; color:#543719;}
+[data-testid="stDataFrame"] {border:1px solid #dfc7a8; border-radius:12px; overflow:hidden;}
+[data-testid="stProgress"] > div > div > div {background:#a66c34;}
+.stTabs [data-baseweb="tab-list"] {gap: .45rem;}
+.stTabs [data-baseweb="tab"] {background:#efdfca; border-radius:9px 9px 0 0; padding:.5rem .95rem;}
+.stTabs [aria-selected="true"] {background:#dfc29e; color:#543719;}
+hr {border-color: #ddc5a6;}
+header[data-testid="stHeader"] {background:transparent;}
+#MainMenu, footer {visibility:hidden;}
+</style>
+""", unsafe_allow_html=True)
 
 POSITION_METRICS = {
-    "Defender": [
-        "Tackles per 90",
-        "Tackle Success Rate (%)",
-        "Interceptions per 90",
-        "Clearances per 90",
-        "Blocks per 90",
-        "Accurate Passes per 90",
-        "Pass Success (%)",
-        "Accurate Long Balls per 90",
-        "Successful Long Balls (%)",
-    ],
-    "Midfielder": [
-        "Tackles per 90",
-        "Interceptions per 90",
-        "Possessions Won Midfield per 90",
-        "Accurate Passes per 90",
-        "Pass Success (%)",
-        "Accurate Long Balls per 90",
-        "Chances Created per 90",
-        "Expected Assists per 90",
-        "Actual Assists per 90",
-        "Successful Dribbles per 90",
-    ],
-    "Forward": [
-        "Goals per 90",
-        "Expected Goals per 90",
-        "Shots per 90",
-        "Shots on Target per 90",
-        "Shot Accuracy (%)",
-        "Shot Conversion Rate (%)",
-        "Expected Assists per 90",
-        "Actual Assists per 90",
-        "Chances Created per 90",
-        "Successful Dribbles per 90",
-    ],
+    "Defender": ["Tackles per 90", "Tackle Success Rate (%)", "Interceptions per 90",
+                 "Clearances per 90", "Blocks per 90", "Accurate Passes per 90",
+                 "Pass Success (%)", "Accurate Long Balls per 90", "Successful Long Balls (%)"],
+    "Midfielder": ["Tackles per 90", "Interceptions per 90", "Possessions Won Midfield per 90",
+                   "Accurate Passes per 90", "Pass Success (%)", "Accurate Long Balls per 90",
+                   "Chances Created per 90", "Expected Assists per 90", "Actual Assists per 90",
+                   "Successful Dribbles per 90"],
+    "Forward": ["Goals per 90", "Expected Goals per 90", "Shots per 90",
+                "Shots on Target per 90", "Shot Accuracy (%)", "Shot Conversion Rate (%)",
+                "Expected Assists per 90", "Actual Assists per 90",
+                "Chances Created per 90", "Successful Dribbles per 90"],
 }
-
 ROLE_SCORES = {
     "Defender": ["Defensive Defender Score", "Ball Playing Defender Score"],
     "Midfielder": ["Ball Winning Midfielder Score", "Creative Midfielder Score"],
     "Forward": ["Goal Scorer Score", "Creative Forward Score"],
 }
-
 NAVIGATION = {
-    "Command center": ":material/space_dashboard:",
-    "Player finder": ":material/person_search:",
-    "Compare": ":material/compare_arrows:",
-    "Recruitment lab": ":material/biotech:",
-    "Shortlist": ":material/bookmark:",
+    "Overview": "▦",
+    "Performance trends": "⌁",
+    "Role analysis": "◈",
+    "Player intelligence": "◎",
+    "Recruitment lab": "⌕",
+    "Shortlist": "★",
 }
 
-
 @st.cache_data(show_spinner=False)
-def load_data() -> pd.DataFrame:
-    data_path = (
-        Path(__file__).resolve().parent.parent
-        / "data"
-        / "processed"
-        / "premier_league_2023_24_scouting_final.csv"
-    )
-    data = pd.read_csv(data_path)
-    numeric_columns = [column for column in data.columns if column not in {"Player", "Team", "Country", "Pos", "Position_Group"}]
-    data[numeric_columns] = data[numeric_columns].apply(pd.to_numeric, errors="coerce")
+def load_data():
+    path = (Path(__file__).resolve().parent.parent / "data" / "processed"
+            / "premier_league_2023_24_scouting_final.csv")
+    data = pd.read_csv(path)
+    text_columns = {"Player", "Team", "Country", "Pos", "Position_Group"}
+    numeric = [col for col in data.columns if col not in text_columns]
+    data[numeric] = data[numeric].apply(pd.to_numeric, errors="coerce")
     return data
-
 
 try:
     df = load_data()
 except FileNotFoundError:
-    st.error("The processed scouting dataset could not be found in `data/processed`.")
+    st.error("Missing `data/processed/premier_league_2023_24_scouting_final.csv`. Run from your existing project and keep the data folder.")
     st.stop()
-except Exception as exc:
-    st.error(f"The scouting dataset could not be loaded: {exc}")
+except Exception as error:
+    st.error(f"Unable to load processed dataset: {error}")
     st.stop()
 
+required = ["Player", "Team", "Position_Group", "Age", "Minutes"]
+missing = [col for col in required if col not in df.columns]
+if missing:
+    st.error(f"The processed dataset is missing required columns: {', '.join(missing)}")
+    st.stop()
 
 if "shortlist" not in st.session_state:
     st.session_state.shortlist = []
 
+def available(columns, frame=None):
+    frame = df if frame is None else frame
+    return [name for name in columns if name in frame.columns and name is not None]
 
-def available(columns: list[str]) -> list[str]:
-    return [column for column in columns if column in df.columns]
+def number(value, decimals=1):
+    return "—" if pd.isna(value) else f"{float(value):,.{decimals}f}"
 
+def integer(value):
+    return "—" if pd.isna(value) else f"{int(float(value)):,}"
 
-def as_number(value, decimals: int = 1, suffix: str = "") -> str:
-    if pd.isna(value):
-        return "—"
-    return f"{float(value):,.{decimals}f}{suffix}"
+def get_player(name):
+    found = df.loc[df["Player"] == name]
+    return None if found.empty else found.iloc[0]
 
-
-def as_int(value) -> str:
-    if pd.isna(value):
-        return "—"
-    return f"{int(float(value)):,}"
-
-
-def get_player(name: str) -> pd.Series | None:
-    match = df.loc[df["Player"] == name]
-    return None if match.empty else match.iloc[0]
-
-
-def metrics_for(position: str) -> list[str]:
+def metrics_for(position):
     return available(POSITION_METRICS.get(position, []))
 
+def add_shortlist(name):
+    if name not in st.session_state.shortlist:
+        st.session_state.shortlist.append(name)
 
-def percentile_table(name: str) -> pd.DataFrame:
+def remove_shortlist(name):
+    if name in st.session_state.shortlist:
+        st.session_state.shortlist.remove(name)
+
+def plot_theme(fig, height=320):
+    fig.update_layout(
+        template="plotly_white", height=height,
+        margin=dict(l=12, r=12, t=15, b=12),
+        paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+        font=dict(color=INK, family="Arial", size=11),
+        legend=dict(title_text="", font=dict(size=10)),
+        hoverlabel=dict(bgcolor=IVORY, font_color=INK),
+    )
+    fig.update_xaxes(gridcolor="rgba(104,64,30,.12)", zeroline=False)
+    fig.update_yaxes(gridcolor="rgba(104,64,30,.12)", zeroline=False)
+    return fig
+
+def radar_chart(name_a, name_b=None):
+    a = get_player(name_a)
+    if a is None:
+        return None
+    pairs = [(m, f"{m} Percentile") for m in metrics_for(str(a["Position_Group"]))
+             if f"{m} Percentile" in df.columns]
+    if len(pairs) < 3:
+        return None
+    labels = [m.replace(" per 90", "").replace("Expected Goals", "xG")
+              .replace("Expected Assists", "xA") for m, _ in pairs]
+    fig = go.Figure()
+    for name, color, fill in [(name_a, BROWN, "rgba(104,64,30,.20)"),
+                              (name_b, "#CB863A", "rgba(203,134,58,.17)")]:
+        if name is None:
+            continue
+        player = get_player(name)
+        if player is None or player["Position_Group"] != a["Position_Group"]:
+            continue
+        # Genuine missing percentiles remain missing; never fabricate 50th percentile.
+        values = [float(player[col]) if pd.notna(player.get(col)) else None
+                  for _, col in pairs]
+        fig.add_trace(go.Scatterpolar(r=values, theta=labels, name=name,
+                                     fill="toself", line_color=color, fillcolor=fill,
+                                     connectgaps=False))
+    fig.update_layout(
+        height=395, margin=dict(l=45, r=45, t=25, b=20),
+        paper_bgcolor="rgba(0,0,0,0)", font=dict(color=INK, size=10),
+        polar=dict(bgcolor="rgba(0,0,0,0)",
+                   radialaxis=dict(range=[0, 100], tickvals=[20, 40, 60, 80, 100],
+                                   gridcolor="#dfc9ab"),
+                   angularaxis=dict(gridcolor="#ead9c3")),
+        legend=dict(orientation="h", x=.5, xanchor="center", y=1.15),
+    )
+    return fig
+
+def percentile_table(name):
     player = get_player(name)
+    records = []
     if player is None:
         return pd.DataFrame(columns=["Metric", "Value", "Percentile"])
-    records = []
-    for metric in metrics_for(str(player.get("Position_Group", ""))):
-        percentile_column = f"{metric} Percentile"
-        if percentile_column in df.columns and pd.notna(player.get(percentile_column)):
-            records.append(
-                {
-                    "Metric": metric,
-                    "Value": player.get(metric),
-                    "Percentile": float(player.get(percentile_column)),
-                }
-            )
-    return pd.DataFrame(records)
+    for metric in metrics_for(player["Position_Group"]):
+        col = f"{metric} Percentile"
+        if col in df.columns and pd.notna(player.get(col)):
+            records.append({"Metric": metric, "Value": player.get(metric),
+                            "Percentile": float(player[col])})
+    return pd.DataFrame(records, columns=["Metric", "Value", "Percentile"])
 
-
-def similarity_pool(name: str) -> pd.DataFrame:
+def similarity_pool(name):
     target = get_player(name)
     if target is None:
         return pd.DataFrame()
-    position = str(target.get("Position_Group", ""))
-    metrics = metrics_for(position)
+    pos = target["Position_Group"]
+    metrics = metrics_for(pos)
     if len(metrics) < 3:
         return pd.DataFrame()
-
-    candidates = df.loc[df["Position_Group"] == position].copy()
-    coverage = candidates[metrics].notna().sum(axis=1)
-    candidates = candidates.loc[coverage >= int(np.ceil(len(metrics) * 0.7))].copy()
-    if name not in candidates["Player"].values:
+    pool = df.loc[df["Position_Group"] == pos].copy()
+    eligible = pool[metrics].notna().sum(axis=1) >= int(np.ceil(len(metrics) * .70))
+    pool = pool.loc[eligible].copy()
+    if name not in pool["Player"].values or len(pool) < 2:
         return pd.DataFrame()
-
-    values = candidates[metrics].apply(pd.to_numeric, errors="coerce")
+    values = pool[metrics].apply(pd.to_numeric, errors="coerce")
     values = values.fillna(values.median(numeric_only=True)).fillna(0)
     scaled = StandardScaler().fit_transform(values)
-    target_index = candidates["Player"].tolist().index(name)
-    candidates["Similarity"] = cosine_similarity(scaled[target_index].reshape(1, -1), scaled)[0] * 100
-    return candidates
+    target_index = pool["Player"].tolist().index(name)
+    pool["Similarity"] = cosine_similarity(scaled[target_index].reshape(1, -1), scaled)[0] * 100
+    return pool
 
-
-def similar_players(
-    name: str,
-    max_age: int | None = None,
-    min_minutes: int = 0,
-    min_similarity: int = 0,
-    exclude_club: bool = False,
-    limit: int = 10,
-) -> pd.DataFrame:
+def similar_players(name, max_age=None, min_minutes=900,
+                    min_similarity=0, exclude_club=True, limit=12):
     target = get_player(name)
     pool = similarity_pool(name)
     if target is None or pool.empty:
         return pd.DataFrame()
     result = pool.loc[pool["Player"] != name].copy()
-    if exclude_club and "Team" in result:
-        result = result.loc[result["Team"] != target.get("Team")]
-    if max_age is not None and "Age" in result:
+    if exclude_club:
+        result = result.loc[result["Team"] != target["Team"]]
+    if max_age is not None:
         result = result.loc[result["Age"] <= max_age]
-    if "Minutes" in result:
-        result = result.loc[result["Minutes"] >= min_minutes]
-    result = result.loc[result["Similarity"] >= min_similarity]
-    columns = available(["Player", "Team", "Position_Group", "Age", "Minutes", "Scouting_Score", "Similarity"])
+    result = result.loc[(result["Minutes"] >= min_minutes)
+                        & (result["Similarity"] >= min_similarity)]
+    columns = available(["Player", "Team", "Position_Group", "Age", "Minutes",
+                         "Scouting_Score", "Similarity"], result)
     return result.sort_values("Similarity", ascending=False)[columns].head(limit).reset_index(drop=True)
 
-
-def shortlist_add(name: str) -> None:
-    if name not in st.session_state.shortlist:
-        st.session_state.shortlist.append(name)
-
-
-def shortlist_remove(name: str) -> None:
-    if name in st.session_state.shortlist:
-        st.session_state.shortlist.remove(name)
-
-
-def default_player(players: list[str], preferred: str) -> int:
-    return players.index(preferred) if preferred in players else 0
-
-
-def chart_layout(fig: go.Figure, height: int = 420) -> go.Figure:
-    fig.update_layout(
-        height=height,
-        margin=dict(l=12, r=12, t=30, b=12),
-        paper_bgcolor="rgba(0,0,0,0)",
-        plot_bgcolor="rgba(0,0,0,0)",
-        font=dict(color="#DCE7E2"),
-        hoverlabel=dict(bgcolor="#13231D", font_color="#FFFFFF"),
-        legend_title_text="",
-    )
-    fig.update_xaxes(gridcolor="rgba(148,163,184,.12)", zeroline=False)
-    fig.update_yaxes(gridcolor="rgba(148,163,184,.12)", zeroline=False)
-    return fig
-
-
-def radar_chart(first_name: str, second_name: str | None = None) -> go.Figure | None:
-    first = get_player(first_name)
-    if first is None:
-        return None
-    metrics = metrics_for(str(first.get("Position_Group", "")))
-    pairs = [(metric, f"{metric} Percentile") for metric in metrics if f"{metric} Percentile" in df.columns]
-    if len(pairs) < 3:
-        return None
-
-    labels = [
-        metric.replace(" per 90", "").replace("Expected Goals", "xG").replace("Expected Assists", "xA")
-        for metric, _ in pairs
-    ]
-    values = [float(first.get(column)) if pd.notna(first.get(column)) else 50 for _, column in pairs]
-    fig = go.Figure()
-    fig.add_trace(
-        go.Scatterpolar(
-            r=values,
-            theta=labels,
-            fill="toself",
-            name=first_name,
-            line_color="#39D98A",
-            fillcolor="rgba(57,217,138,.22)",
-        )
-    )
-    if second_name:
-        second = get_player(second_name)
-        if second is not None and second.get("Position_Group") == first.get("Position_Group"):
-            second_values = [float(second.get(column)) if pd.notna(second.get(column)) else 50 for _, column in pairs]
-            fig.add_trace(
-                go.Scatterpolar(
-                    r=second_values,
-                    theta=labels,
-                    fill="toself",
-                    name=second_name,
-                    line_color="#60A5FA",
-                    fillcolor="rgba(96,165,250,.16)",
-                )
-            )
-    fig.update_layout(
-        height=480,
-        margin=dict(l=45, r=45, t=35, b=30),
-        paper_bgcolor="rgba(0,0,0,0)",
-        font=dict(color="#DCE7E2"),
-        polar=dict(
-            bgcolor="rgba(0,0,0,0)",
-            radialaxis=dict(range=[0, 100], tickvals=[20, 40, 60, 80, 100], gridcolor="rgba(148,163,184,.18)"),
-            angularaxis=dict(gridcolor="rgba(148,163,184,.14)"),
-        ),
-        legend=dict(orientation="h", x=0.5, xanchor="center", y=1.08),
-    )
-    return fig
-
-
-def player_header(player: pd.Series, key: str) -> None:
-    top = st.container(horizontal=True, vertical_alignment="center")
-    with top:
-        with st.container():
-            st.subheader(str(player["Player"]))
-            st.caption(
-                f"{player.get('Team', 'Unknown club')} · {player.get('Position_Group', 'Unknown role')} · "
-                f"{player.get('Country', '—')}"
-            )
-        if player["Player"] in st.session_state.shortlist:
-            if st.button("Shortlisted", icon=":material/bookmark_added:", key=f"remove_{key}", type="tertiary"):
-                shortlist_remove(str(player["Player"]))
-                st.rerun()
-        elif st.button("Add to shortlist", icon=":material/bookmark_add:", key=f"add_{key}", type="primary"):
-            shortlist_add(str(player["Player"]))
-            st.rerun()
-
-
-def player_snapshot(player: pd.Series, prefix: str) -> None:
-    metrics = st.container(horizontal=True)
-    metrics.metric("Scout score", as_number(player.get("Scouting_Score")), border=True)
-    metrics.metric("Age", as_int(player.get("Age")), border=True)
-    metrics.metric("Minutes", as_int(player.get("Minutes")), border=True)
-    metrics.metric("Matches", as_int(player.get("Matches")), border=True)
-    role_columns = [column for column in ROLE_SCORES.get(str(player.get("Position_Group", "")), []) if column in player.index]
-    if role_columns:
-        roles = st.container(horizontal=True)
-        for role in role_columns:
-            roles.metric(role.replace(" Score", ""), as_number(player.get(role)), border=True)
-
-
-def player_detail(name: str, key: str) -> None:
-    player = get_player(name)
-    if player is None:
-        return
-    player_header(player, key)
-    player_snapshot(player, key)
-    overview, profile, report = st.tabs(["Overview", "Percentile profile", "Scout note"])
-    with overview:
-        columns = available(
-            [
-                "Goals per 90",
-                "Expected Goals per 90",
-                "Actual Assists per 90",
-                "Expected Assists per 90",
-                "Chances Created per 90",
-                "Tackles per 90",
-                "Interceptions per 90",
-                "Pass Success (%)",
-                "FotMob Rating",
-            ]
-        )
-        rows = pd.DataFrame({"Metric": columns, "Value": [player.get(column) for column in columns]}).dropna()
-        st.dataframe(rows, hide_index=True, width="stretch")
-    with profile:
-        radar = radar_chart(name)
-        if radar:
-            st.plotly_chart(radar, width="stretch", config={"displayModeBar": False})
-        else:
-            st.info("There is not enough percentile data to draw this profile.")
-    with report:
-        percentiles = percentile_table(name).sort_values("Percentile", ascending=False)
-        if percentiles.empty:
-            st.info("There is not enough percentile data to generate a report.")
-        else:
-            strengths = percentiles.head(3)
-            risks = percentiles.loc[percentiles["Percentile"] < 45].tail(3).sort_values("Percentile")
-            st.markdown(
-                f"**Profile:** {player.get('Position_Group', 'Player')} with a scout score of "
-                f"**{as_number(player.get('Scouting_Score'))}** across the available position-relative metrics."
-            )
-            st.write("**Standout qualities**")
-            for row in strengths.itertuples():
-                st.markdown(f"- {row.Metric} — {row.Percentile:.0f}th percentile")
-            st.write("**Watch points**")
-            if risks.empty:
-                st.markdown("- No metric falls below the 45th percentile in the available profile.")
-            else:
-                for row in risks.itertuples():
-                    st.markdown(f"- {row.Metric} — {row.Percentile:.0f}th percentile")
-            st.caption("Use this statistical note alongside video, tactical, medical and financial assessment.")
-
-
-def player_table(data: pd.DataFrame, key: str):
-    display = data[available(["Player", "Team", "Position_Group", "Age", "Minutes", "Scouting_Score", "Similarity"])]
+def player_table(frame, key, include_similarity=False):
+    columns = available(["Player", "Team", "Position_Group", "Age", "Minutes",
+                         "Scouting_Score"] + (["Similarity"] if include_similarity else []), frame)
     config = {
         "Player": st.column_config.TextColumn("Player", pinned=True),
         "Age": st.column_config.NumberColumn("Age", format="%d"),
         "Minutes": st.column_config.NumberColumn("Minutes", format="%d"),
         "Scouting_Score": st.column_config.ProgressColumn("Scout score", min_value=0, max_value=100, format="%.1f"),
-        "Similarity": st.column_config.ProgressColumn("Similarity", min_value=0, max_value=100, format="%.1f%%"),
+        "Similarity": st.column_config.NumberColumn("Similarity index", format="%.1f"),
     }
-    return st.dataframe(
-        display,
-        key=key,
-        hide_index=True,
-        width="stretch",
-        height=min(520, 42 + len(display) * 35),
-        column_config=config,
-        on_select="rerun",
-        selection_mode="single-row",
-    )
+    return st.dataframe(frame[columns], key=key, hide_index=True, width="stretch",
+                        height=min(430, max(150, 40 + len(frame) * 35)),
+                        column_config={k: v for k, v in config.items() if k in columns},
+                        on_select="rerun", selection_mode="single-row")
 
-
-with st.sidebar:
-    st.title("ScoutVision")
-    st.caption("Recruitment intelligence · Premier League 2023/24")
-    st.success("Analytics engine online", icon=":material/check_circle:")
-    st.divider()
-    page = st.radio(
-        "Workspace",
-        list(NAVIGATION),
-        format_func=lambda item: f"{NAVIGATION[item]}  {item}",
-        label_visibility="collapsed",
-    )
-    st.divider()
-    st.caption("DATASET")
-    st.metric("Players", f"{df['Player'].nunique():,}")
-    summary = st.container(horizontal=True)
-    summary.metric("Clubs", f"{df['Team'].nunique():,}")
-    summary.metric("Shortlist", len(st.session_state.shortlist))
-    st.caption("Scores are position-relative and intended to support, not replace, live scouting.")
-
-
-st.title(page)
-st.caption("Turn performance data into faster, more confident recruitment decisions.")
-
-
-if page == "Command center":
-    minimum_minutes = st.segmented_control(
-        "Sample threshold",
-        options=[0, 450, 900, 1800],
-        default=900,
-        format_func=lambda value: "All players" if value == 0 else f"{value:,}+ minutes",
-    )
-    qualified = df.loc[df["Minutes"].fillna(0) >= (minimum_minutes or 0)].copy()
-    stats = st.container(horizontal=True)
-    stats.metric("Qualified players", f"{len(qualified):,}", border=True)
-    stats.metric("Clubs covered", f"{qualified['Team'].nunique():,}", border=True)
-    stats.metric("Median age", as_number(qualified["Age"].median()), border=True)
-    stats.metric("Median scout score", as_number(qualified["Scouting_Score"].median()), border=True)
-
-    left, right = st.columns([1.15, 1], gap="large")
-    with left:
-        with st.container(border=True):
-            st.subheader("Top performers")
-            leaders = qualified.dropna(subset=["Scouting_Score"]).nlargest(12, "Scouting_Score").sort_values("Scouting_Score")
-            fig = px.bar(
-                leaders,
-                x="Scouting_Score",
-                y="Player",
-                color="Position_Group",
-                orientation="h",
-                hover_data=available(["Team", "Age", "Minutes"]),
-                labels={"Scouting_Score": "Scout score", "Player": ""},
-            )
-            st.plotly_chart(chart_layout(fig), width="stretch", config={"displayModeBar": False})
-    with right:
-        with st.container(border=True):
-            st.subheader("Age versus performance")
-            fig = px.scatter(
-                qualified.dropna(subset=["Age", "Scouting_Score"]),
-                x="Age",
-                y="Scouting_Score",
-                color="Position_Group",
-                size="Minutes",
-                size_max=18,
-                hover_name="Player",
-                hover_data=available(["Team", "Minutes"]),
-                labels={"Scouting_Score": "Scout score"},
-            )
-            st.plotly_chart(chart_layout(fig), width="stretch", config={"displayModeBar": False})
-
-    st.subheader("Role leaders")
-    role_tabs = st.tabs(list(ROLE_SCORES))
-    for tab, position in zip(role_tabs, ROLE_SCORES):
-        with tab:
-            position_data = qualified.loc[qualified["Position_Group"] == position]
-            role_cols = available(ROLE_SCORES[position])
-            if role_cols:
-                role_choice = st.segmented_control(
-                    "Role",
-                    role_cols,
-                    default=role_cols[0],
-                    format_func=lambda value: value.replace(" Score", ""),
-                    key=f"role_{position}",
-                )
-                leaders = position_data.dropna(subset=[role_choice]).nlargest(10, role_choice)
-                event = player_table(leaders, f"leaderboard_{position}")
-                if event.selection.rows:
-                    with st.expander("Selected player", expanded=True):
-                        player_detail(str(leaders.iloc[event.selection.rows[0]]["Player"]), f"leader_{position}")
-
-
-elif page == "Player finder":
-    st.write("Build a target list, select a row, and inspect the player without leaving the page.")
-    with st.form("finder_filters", border=True):
-        row = st.container(horizontal=True)
-        positions = row.multiselect("Positions", sorted(df["Position_Group"].dropna().unique()), placeholder="All positions")
-        clubs = row.multiselect("Clubs", sorted(df["Team"].dropna().unique()), placeholder="All clubs")
-        age_range = row.slider("Age", int(df["Age"].min()), int(df["Age"].max()), (18, 30))
-        minutes = row.number_input("Minimum minutes", 0, int(df["Minutes"].max()), 900, 100)
-        score = row.slider("Minimum scout score", 0, 100, 50)
-        submitted = st.form_submit_button("Apply filters", icon=":material/filter_alt:", type="primary")
-
-    filtered = df.copy()
-    if positions:
-        filtered = filtered.loc[filtered["Position_Group"].isin(positions)]
-    if clubs:
-        filtered = filtered.loc[filtered["Team"].isin(clubs)]
-    filtered = filtered.loc[
-        filtered["Age"].between(*age_range)
-        & (filtered["Minutes"] >= minutes)
-        & (filtered["Scouting_Score"] >= score)
-    ].sort_values("Scouting_Score", ascending=False)
-
-    st.subheader(f"{len(filtered):,} matching players")
-    if filtered.empty:
-        st.info("No players match these filters. Widen the age range or lower the minutes and score thresholds.")
+def scout_note(name):
+    player = get_player(name)
+    stats = percentile_table(name).sort_values("Percentile", ascending=False)
+    if player is None or stats.empty:
+        st.info("Not enough percentile data for a statistical report.")
+        return
+    st.write(f"**{player['Player']}** · {player['Team']} · {player['Position_Group']}")
+    st.caption("Season 2023/24 · Relative to the player's broad positional group")
+    top = stats.head(3)
+    bottom = stats.loc[stats["Percentile"] < 45].sort_values("Percentile").head(3)
+    st.write("**Strong statistical indicators**")
+    for row in top.itertuples():
+        st.write(f"{row.Metric}: {row.Percentile:.0f}th percentile")
+    st.write("**Areas to review on video**")
+    if bottom.empty:
+        st.write("No available selected metric below the 45th percentile.")
     else:
-        event = player_table(filtered, "finder_results")
-        selected_index = event.selection.rows[0] if event.selection.rows else 0
-        with st.expander("Player dossier", expanded=bool(event.selection.rows)):
-            player_detail(str(filtered.iloc[selected_index]["Player"]), "finder")
+        for row in bottom.itertuples():
+            st.write(f"{row.Metric}: {row.Percentile:.0f}th percentile")
+    st.caption("This is a rule-based statistical summary, not a generative AI assessment. "
+               "It does not measure off-ball decisions, tactical fit, salary or medical risk.")
 
-
-elif page == "Compare":
-    all_players = sorted(df["Player"].dropna().unique().tolist())
-    selectors = st.container(horizontal=True)
-    player_a = selectors.selectbox("First player", all_players, index=default_player(all_players, "Rodri"))
-    row_a = get_player(player_a)
-    peer_names = sorted(
-        df.loc[(df["Position_Group"] == row_a.get("Position_Group")) & (df["Player"] != player_a), "Player"].dropna().unique().tolist()
-    )
-    player_b = selectors.selectbox("Positional peer", peer_names, index=0)
-    row_b = get_player(player_b)
-
-    first, second = st.columns(2, gap="large")
-    with first:
-        with st.container(border=True):
-            player_header(row_a, "compare_a")
-            player_snapshot(row_a, "compare_a")
-    with second:
-        with st.container(border=True):
-            player_header(row_b, "compare_b")
-            player_snapshot(row_b, "compare_b")
-
-    radar = radar_chart(player_a, player_b)
-    if radar:
-        with st.container(border=True):
-            st.subheader("Position-relative profile")
-            st.plotly_chart(radar, width="stretch", config={"displayModeBar": False})
-
-    metrics = metrics_for(str(row_a.get("Position_Group", "")))
-    comparison = pd.DataFrame(
-        {
-            "Metric": metrics,
-            player_a: [row_a.get(metric) for metric in metrics],
-            player_b: [row_b.get(metric) for metric in metrics],
-        }
-    )
-    comparison["Leader"] = comparison.apply(
-        lambda row: player_a if row[player_a] > row[player_b] else player_b if row[player_b] > row[player_a] else "Level",
-        axis=1,
-    )
-    st.subheader("Metric breakdown")
-    st.dataframe(comparison, hide_index=True, width="stretch")
-
-
-elif page == "Recruitment lab":
-    st.write("Use a known player as the profile template, then tighten the recruitment constraints.")
-    outfield = df.loc[df["Position_Group"].isin(POSITION_METRICS), "Player"].dropna().sort_values().unique().tolist()
-    with st.form("recruitment_constraints", border=True):
-        controls = st.container(horizontal=True)
-        reference = controls.selectbox("Reference player", outfield, index=default_player(outfield, "Erling Haaland"))
-        max_age = controls.slider("Maximum age", 18, 40, 27)
-        min_minutes = controls.number_input("Minimum minutes", 0, int(df["Minutes"].max()), 900, 100)
-        min_similarity = controls.slider("Minimum similarity", 0, 100, 55)
-        result_count = controls.select_slider("Results", options=[5, 10, 15, 20], value=10)
-        search = st.form_submit_button("Find alternatives", icon=":material/search:", type="primary")
-
-    reference_player = get_player(reference)
-    st.caption(
-        f"Matching the {reference_player.get('Position_Group', 'player')} profile of {reference} · "
-        f"{reference_player.get('Team', '')}"
-    )
-    alternatives = similar_players(reference, max_age, min_minutes, min_similarity, True, result_count)
-    if alternatives.empty:
-        st.info("No alternatives match every constraint. Lower the similarity or minutes threshold, or raise the age limit.")
-    else:
-        event = player_table(alternatives, "alternative_results")
-        selected_index = event.selection.rows[0] if event.selection.rows else 0
-        chosen = str(alternatives.iloc[selected_index]["Player"])
-        detail, comparison_tab = st.tabs(["Candidate dossier", "Compare with reference"])
-        with detail:
-            player_detail(chosen, "alternative")
-        with comparison_tab:
-            radar = radar_chart(reference, chosen)
-            if radar:
-                st.plotly_chart(radar, width="stretch", config={"displayModeBar": False})
-
-
-elif page == "Shortlist":
-    if not st.session_state.shortlist:
-        st.info("Your shortlist is empty. Add candidates from the player finder, comparison, or recruitment lab.", icon=":material/bookmark:")
-    else:
-        shortlist = (
-            df.loc[df["Player"].isin(st.session_state.shortlist)]
-            .sort_values("Scouting_Score", ascending=False)
-            .reset_index(drop=True)
-        )
-        st.write(f"{len(shortlist)} saved candidate{'s' if len(shortlist) != 1 else ''}")
-        event = player_table(shortlist, "shortlist_table")
-        selected_index = event.selection.rows[0] if event.selection.rows else 0
-        selected_name = str(shortlist.iloc[selected_index]["Player"])
-        actions = st.container(horizontal=True)
-        if actions.button("Remove selected", icon=":material/bookmark_remove:"):
-            shortlist_remove(selected_name)
+def player_dossier(name, key):
+    row = get_player(name)
+    if row is None:
+        return
+    head, action = st.columns([4, 1], vertical_alignment="center")
+    with head:
+        st.subheader(str(row["Player"]))
+        st.caption(f"{row['Team']}  ·  {row['Position_Group']}  ·  {row.get('Country', '—')}")
+    with action:
+        if name in st.session_state.shortlist:
+            if st.button("Remove ★", key=f"remove_{key}"):
+                remove_shortlist(name)
+                st.rerun()
+        elif st.button("Save ★", type="primary", key=f"save_{key}"):
+            add_shortlist(name)
             st.rerun()
-        csv = shortlist[available(["Player", "Team", "Position_Group", "Age", "Minutes", "Scouting_Score"])].to_csv(index=False)
-        actions.download_button(
-            "Export shortlist",
-            csv,
-            "scoutvision_shortlist.csv",
-            "text/csv",
-            icon=":material/download:",
-        )
-        with st.expander("Selected player", expanded=bool(event.selection.rows)):
-            player_detail(selected_name, "shortlist")
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("Scout score", number(row.get("Scouting_Score")))
+    c2.metric("Age", integer(row.get("Age")))
+    c3.metric("Minutes", integer(row.get("Minutes")))
+    c4.metric("Matches", integer(row.get("Matches")))
+    role_cols = available(ROLE_SCORES.get(str(row["Position_Group"]), []))
+    if role_cols:
+        roles = st.columns(len(role_cols))
+        for col, metric in zip(roles, role_cols):
+            col.metric(metric.replace(" Score", ""), number(row.get(metric)))
+    radar_tab, metrics_tab, note_tab = st.tabs(["Performance radar", "Metric details", "Scout note"])
+    with radar_tab:
+        chart = radar_chart(name)
+        if chart is None:
+            st.info("No outfield radar profile is available for this player.")
+        else:
+            st.plotly_chart(chart, width="stretch", config={"displayModeBar": False})
+            st.caption("Blank radar dimensions indicate unavailable data, not average performance.")
+    with metrics_tab:
+        stats = percentile_table(name)
+        if stats.empty:
+            st.info("No suitable position-relative metrics found.")
+        else:
+            st.dataframe(stats, hide_index=True, width="stretch",
+                         column_config={"Percentile": st.column_config.ProgressColumn("Percentile", min_value=0, max_value=100)})
+    with note_tab:
+        scout_note(name)
 
+# ---------- Persistent left-side navigation ----------
+with st.sidebar:
+    st.markdown("**⚽ SCOUTVISION AI**")
+    st.caption("FOOTBALL RECRUITMENT INTELLIGENCE")
+    st.divider()
+    page = st.radio("Navigation", list(NAVIGATION),
+                    format_func=lambda name: f"{NAVIGATION[name]}   {name}",
+                    label_visibility="collapsed")
+    st.divider()
+    st.caption("DATA SCOPE")
+    st.write("**Premier League  ·  2023/24**")
+    st.caption(f"{df['Player'].nunique():,} player names · {df['Team'].nunique()} clubs")
+    st.caption(f"★ {len(st.session_state.shortlist)} players on shortlist")
+
+# ---------- Compact brand header, no indented HTML blocks ----------
+st.markdown("<div style='font-size:16px;font-weight:800;color:#593719'>"
+            "ScoutVision AI — Football Recruitment Intelligence</div>"
+            "<div style='font-size:12px;color:#806e5c;margin:4px 0 14px'>"
+            "Discover. Compare. Recruit.</div>", unsafe_allow_html=True)
+
+# ---------- Global reference-style top filter strip ----------
+with st.container(border=True):
+    f1, f2, f3, f4 = st.columns([1.3, 1.4, 1.1, 1.2])
+    clubs = f1.multiselect("Club", sorted(df["Team"].dropna().unique()), placeholder="All clubs")
+    positions = f2.multiselect("Position", sorted(df["Position_Group"].dropna().unique()), placeholder="All positions")
+    age_min = int(df["Age"].dropna().min()) if df["Age"].notna().any() else 17
+    age_max = int(df["Age"].dropna().max()) if df["Age"].notna().any() else 40
+    age_range = f3.slider("Season age", age_min, age_max, (age_min, age_max)) if age_min < age_max else (age_min, age_max)
+    min_minutes = f4.select_slider("Min. minutes", options=[0, 450, 900, 1800, 2700], value=900)
+
+filtered = df.loc[df["Age"].between(*age_range) & (df["Minutes"] >= min_minutes)].copy()
+if clubs:
+    filtered = filtered.loc[filtered["Team"].isin(clubs)]
+if positions:
+    filtered = filtered.loc[filtered["Position_Group"].isin(positions)]
+
+st.title({"Overview": "Recruitment overview", "Performance trends": "Performance trends",
+          "Role analysis": "Position & role analysis", "Player intelligence": "Player intelligence",
+          "Recruitment lab": "Recruitment lab", "Shortlist": "Recruitment shortlist"}[page])
+st.caption(f"Premier League 2023/24  •  {len(filtered)} records in current filters  •  Broad position groups")
+
+# ======================== OVERVIEW ========================
+if page == "Overview":
+    k1, k2, k3, k4, k5 = st.columns(5)
+    k1.metric("Players in view", len(filtered))
+    k2.metric("Clubs", filtered["Team"].nunique())
+    k3.metric("Median scout score", number(filtered["Scouting_Score"].median()) if "Scouting_Score" in df else "—")
+    k4.metric("Median season age", number(filtered["Age"].median()))
+    k5.metric("Shortlisted", len(st.session_state.shortlist))
+
+    left, right = st.columns([1.18, 1], gap="medium")
+    with left, st.container(border=True):
+        st.subheader("Highest scouting scores")
+        if filtered["Scouting_Score"].notna().any():
+            leaders = filtered.dropna(subset=["Scouting_Score"]).nlargest(10, "Scouting_Score").sort_values("Scouting_Score")
+            fig = px.bar(leaders, x="Scouting_Score", y="Player", orientation="h",
+                         color_discrete_sequence=[BROWN], hover_data=available(["Team", "Age", "Position_Group"]))
+            fig.update_layout(xaxis_title="Position-relative scout score", yaxis_title="")
+            st.plotly_chart(plot_theme(fig, 365), width="stretch", config={"displayModeBar": False})
+        else:
+            st.info("No eligible scouting scores in this filter.")
+    with right, st.container(border=True):
+        st.subheader("Players by position")
+        counts = filtered["Position_Group"].value_counts().rename_axis("Position").reset_index(name="Players")
+        if not counts.empty:
+            fig = px.pie(counts, names="Position", values="Players", hole=.62,
+                         color_discrete_sequence=[BROWN, COPPER, GOLD, "#C4A486"])
+            fig.update_traces(textposition="outside", textinfo="percent+label")
+            fig.update_layout(showlegend=False)
+            st.plotly_chart(plot_theme(fig, 365), width="stretch", config={"displayModeBar": False})
+        else:
+            st.info("No players match the current filters.")
+
+    lower_left, lower_right = st.columns([1.15, 1], gap="medium")
+    with lower_left, st.container(border=True):
+        st.subheader("Age versus scout score")
+        plot_df = filtered.dropna(subset=["Age", "Scouting_Score"])
+        if not plot_df.empty:
+            fig = px.scatter(plot_df, x="Age", y="Scouting_Score", color="Position_Group",
+                             hover_name="Player", hover_data=available(["Team", "Minutes"]),
+                             color_discrete_sequence=[BROWN, COPPER, GOLD])
+            fig.update_layout(xaxis_title="Age in 2023/24", yaxis_title="Position-relative scout score")
+            st.plotly_chart(plot_theme(fig, 300), width="stretch", config={"displayModeBar": False})
+        else:
+            st.info("No scored players with age information.")
+    with lower_right, st.container(border=True):
+        st.subheader("Club coverage")
+        teams = filtered["Team"].value_counts().head(10).rename_axis("Club").reset_index(name="Players")
+        if not teams.empty:
+            fig = px.bar(teams.sort_values("Players"), x="Players", y="Club", orientation="h",
+                         color_discrete_sequence=[COPPER])
+            fig.update_layout(yaxis_title="")
+            st.plotly_chart(plot_theme(fig, 300), width="stretch", config={"displayModeBar": False})
+        else:
+            st.info("No clubs in view.")
+
+# ======================== PERFORMANCE ========================
+elif page == "Performance trends":
+    st.caption("Historical 2023/24 cross-sectional profiles, not a time series; no monthly match data is invented.")
+    left, right = st.columns([1.05, 1], gap="medium")
+    with left, st.container(border=True):
+        st.subheader("Goals vs assists")
+        goal_col = next((c for c in ["Actual Goals", "Goals", "Total Goals"] if c in filtered), None)
+        assist_col = next((c for c in ["Actual Assists", "Assists", "Total Assists"] if c in filtered), None)
+        if goal_col and assist_col:
+            frame = filtered.dropna(subset=[goal_col, assist_col])
+            if not frame.empty:
+                fig = px.scatter(frame, x=goal_col, y=assist_col, hover_name="Player",
+                                 color="Position_Group", hover_data=available(["Team", "Age"]),
+                                 color_discrete_sequence=[BROWN, COPPER, GOLD])
+                st.plotly_chart(plot_theme(fig, 370), width="stretch", config={"displayModeBar": False})
+            else:
+                st.info("Goal and assist statistics are missing for this filtered group.")
+        else:
+            st.info("Goal and assist totals are not available in the processed dataset.")
+    with right, st.container(border=True):
+        st.subheader("Minutes vs scout score")
+        frame = filtered.dropna(subset=["Minutes", "Scouting_Score"])
+        if not frame.empty:
+            fig = px.scatter(frame, x="Minutes", y="Scouting_Score", hover_name="Player",
+                             color="Position_Group", color_discrete_sequence=[BROWN, COPPER, GOLD])
+            st.plotly_chart(plot_theme(fig, 370), width="stretch", config={"displayModeBar": False})
+        else:
+            st.info("No eligible records for this view.")
+    with st.container(border=True):
+        st.subheader("Player database")
+        if filtered.empty:
+            st.info("Widen your filters to view players.")
+        else:
+            player_table(filtered.sort_values("Scouting_Score", ascending=False), "performance_players")
+
+# ======================== ROLE ANALYSIS ========================
+elif page == "Role analysis":
+    outfield_roles = [role for role in ROLE_SCORES if any(col in df for col in ROLE_SCORES[role])]
+    if not outfield_roles:
+        st.info("No role-score columns are available.")
+    else:
+        pos = st.segmented_control("Scouting position", outfield_roles, default=outfield_roles[0])
+        options = available(ROLE_SCORES[pos])
+        role = st.selectbox("Tactical scoring role", options, format_func=lambda v: v.replace(" Score", ""))
+        candidates = filtered.loc[filtered["Position_Group"] == pos].dropna(subset=[role])
+        top = candidates.nlargest(15, role)
+        left, right = st.columns([1.15, 1], gap="medium")
+        with left, st.container(border=True):
+            st.subheader("Role leaderboard")
+            if top.empty:
+                st.info("No players with this role score match the filters.")
+            else:
+                fig = px.bar(top.sort_values(role), x=role, y="Player", orientation="h",
+                             color_discrete_sequence=[BROWN], hover_data=available(["Team", "Age", "Minutes"]))
+                fig.update_layout(xaxis_title="Role percentile composite", yaxis_title="")
+                st.plotly_chart(plot_theme(fig, 420), width="stretch", config={"displayModeBar": False})
+        with right, st.container(border=True):
+            st.subheader("Top candidates")
+            if not top.empty:
+                st.dataframe(top[available(["Player", "Team", "Age", "Minutes", role])],
+                             hide_index=True, width="stretch", height=420)
+        st.caption("These role scores are computed from available football statistics, not from verified CB/FB/winger role labels.")
+
+# ======================== PLAYER INTELLIGENCE ========================
+elif page == "Player intelligence":
+    if filtered.empty:
+        st.info("No players match your global filters.")
+    else:
+        names = sorted(filtered["Player"].dropna().unique())
+        chosen = st.selectbox("Select player", names, index=names.index("Rodri") if "Rodri" in names else 0)
+        with st.container(border=True):
+            player_dossier(chosen, "dossier")
+
+# ======================== RECRUITMENT LAB ========================
+elif page == "Recruitment lab":
+    eligible = filtered.loc[filtered["Position_Group"].isin(POSITION_METRICS)]
+    names = sorted(eligible["Player"].dropna().unique())
+    if not names:
+        st.info("No outfield reference players match your global filters.")
+    else:
+        with st.container(border=True):
+            col1, col2, col3, col4 = st.columns(4)
+            reference = col1.selectbox("Reference player", names,
+                                       index=names.index("Erling Haaland") if "Erling Haaland" in names else 0)
+            max_age = col2.slider("Candidate max age", 18, 40, 25)
+            candidate_minutes = col3.select_slider("Candidate min. minutes", [0, 450, 900, 1800, 2700], value=900)
+            threshold = col4.slider("Min. similarity index", 0, 100, 50, 5)
+            exclude_club = st.checkbox("Exclude current club", value=True)
+            limit = st.select_slider("Number of alternatives", [5, 10, 15, 20], value=10)
+        results = similar_players(reference, max_age=max_age, min_minutes=candidate_minutes,
+                                  min_similarity=threshold, exclude_club=exclude_club, limit=limit)
+        st.caption("Cosine similarity uses standardized metrics and a 70% feature-coverage rule. "
+                   "The similarity index is not a transfer probability or scouting grade.")
+        if results.empty:
+            st.info("No alternatives match the constraints. Broaden age, minutes or similarity filters.")
+        else:
+            left, right = st.columns([1.1, 1], gap="medium")
+            with left, st.container(border=True):
+                st.subheader("Closest statistical matches")
+                fig = px.bar(results.sort_values("Similarity"), x="Similarity", y="Player",
+                             orientation="h", color_discrete_sequence=[BROWN],
+                             hover_data=available(["Team", "Age", "Minutes"]))
+                fig.update_layout(xaxis_title="Similarity index", yaxis_title="")
+                st.plotly_chart(plot_theme(fig, 350), width="stretch", config={"displayModeBar": False})
+            with right, st.container(border=True):
+                st.subheader("Candidate shortlist")
+                event = player_table(results, "recruitment_results", include_similarity=True)
+                selected_index = event.selection.rows[0] if event.selection.rows else 0
+                selected = str(results.iloc[selected_index]["Player"])
+                st.caption(f"Selected: {selected}")
+                if selected in st.session_state.shortlist:
+                    st.info("Already shortlisted")
+                elif st.button("★ Add candidate", type="primary"):
+                    add_shortlist(selected)
+                    st.rerun()
+            tabs = st.tabs(["Compare profiles", "Candidate dossier"])
+            with tabs[0]:
+                fig = radar_chart(reference, selected)
+                if fig is not None:
+                    st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
+            with tabs[1]:
+                player_dossier(selected, "recruitment_dossier")
+
+# ======================== SHORTLIST ========================
+elif page == "Shortlist":
+    shortlisted = df.loc[df["Player"].isin(st.session_state.shortlist)].copy()
+    st.caption("This watchlist is stored for the current Streamlit session; export to keep it.")
+    if shortlisted.empty:
+        st.info("No players saved yet. Add one from Player intelligence or Recruitment lab.")
+    else:
+        shortlisted = shortlisted.sort_values("Scouting_Score", ascending=False).reset_index(drop=True)
+        event = player_table(shortlisted, "watchlist")
+        selected_index = event.selection.rows[0] if event.selection.rows else 0
+        selected = str(shortlisted.iloc[selected_index]["Player"])
+        c1, c2 = st.columns(2)
+        if c1.button(f"Remove {selected}"):
+            remove_shortlist(selected)
+            st.rerun()
+        csv = shortlisted[available(["Player", "Team", "Position_Group", "Age", "Minutes", "Scouting_Score"])].to_csv(index=False)
+        c2.download_button("Download shortlist CSV", csv, "scoutvision_shortlist.csv", "text/csv")
+        with st.expander("Selected player dossier", expanded=False):
+            player_dossier(selected, "watchlist_dossier")
 
 st.divider()
-st.caption("ScoutVision · Statistical recruitment intelligence · Premier League 2023/24")
+st.caption("ScoutVision AI  ·  Discover. Compare. Recruit.  ·  Premier League 2023/24 historical data")
+st.caption("The dashboard is a statistical decision-support tool. Scores are position-relative; missing metrics are not equivalent to zero.")
