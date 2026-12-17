@@ -1,0 +1,334 @@
+{
+  "name": "ScoutVision Paper",
+  "dataColors": [
+    "#2E5A4C",
+    "#C4A062",
+    "#6B8299",
+    "#8AA68E",
+    "#C07A5E",
+    "#A9A69C",
+    "#4F6478",
+    "#7E9A8C"
+  ],
+  "foreground": "#1F2421",
+  "foregroundNeutralSecondary": "#5C615A",
+  "foregroundNeutralTertiary": "#6B7068",
+  "background": "#FBFAF6",
+  "backgroundLight": "#F4F2EC",
+  "backgroundNeutral": "#E3DFD4",
+  "tableAccent": "#1F2421",
+  "good": "#2E5A4C",
+  "neutral": "#C4A062",
+  "bad": "#C07A5E",
+  "maximum": "#2E5A4C",
+  "center": "#8AA68E",
+  "minimum": "#ECE8DF",
+  "textClasses": {
+    "callout": {
+      "fontSize": 24,
+      "fontFace": "Georgia",
+      "color": "#1F2421"
+    },
+    "title": {
+      "fontSize": 12,
+      "fontFace": "Georgia",
+      "color": "#1F2421"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Georgia",
+      "color": "#1F2421"
+    },
+    "label": {
+      "fontSize": 9,
+      "fontFace": "DIN",
+      "color": "#5C615A"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FBFAF6"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#E3DFD4"
+              }
+            },
+            "radius": 4
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "padding": [
+          {
+            "top": 14,
+            "bottom": 14,
+            "left": 16,
+            "right": 16
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontSize": 12,
+            "fontFamily": "Georgia",
+            "fontColor": {
+              "solid": {
+                "color": "#1F2421"
+              }
+            }
+          }
+        ],
+        "subTitle": [
+          {
+            "fontSize": 9,
+            "fontFamily": "DIN",
+            "fontColor": {
+              "solid": {
+                "color": "#6B7068"
+              }
+            }
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": true,
+            "foreground": {
+              "solid": {
+                "color": "#6B7068"
+              }
+            }
+          }
+        ],
+        "categoryAxis": [
+          {
+            "gridlineShow": false,
+            "labelColor": {
+              "solid": {
+                "color": "#6B7068"
+              }
+            },
+            "fontSize": 9,
+            "fontFamily": "DIN"
+          }
+        ],
+        "valueAxis": [
+          {
+            "gridlineShow": true,
+            "gridlineColor": {
+              "solid": {
+                "color": "#E6E2D8"
+              }
+            },
+            "gridlineStyle": "solid",
+            "labelColor": {
+              "solid": {
+                "color": "#6B7068"
+              }
+            },
+            "fontSize": 9,
+            "fontFamily": "DIN"
+          }
+        ],
+        "legend": [
+          {
+            "show": true,
+            "position": "Top",
+            "labelColor": {
+              "solid": {
+                "color": "#5C615A"
+              }
+            },
+            "fontSize": 9,
+            "fontFamily": "DIN"
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4F2EC"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4F2EC"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "fontSize": 24,
+            "fontFamily": "Georgia",
+            "color": {
+              "solid": {
+                "color": "#1F2421"
+              }
+            }
+          }
+        ],
+        "categoryLabels": [
+          {
+            "show": true,
+            "fontSize": 8,
+            "fontFamily": "DIN",
+            "color": {
+              "solid": {
+                "color": "#6B7068"
+              }
+            }
+          }
+        ],
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [
+          {
+            "gridVertical": false,
+            "gridHorizontal": true,
+            "gridHorizontalColor": {
+              "solid": {
+                "color": "#EDEAE2"
+              }
+            },
+            "rowPadding": 3,
+            "outlineColor": {
+              "solid": {
+                "color": "#1F2421"
+              }
+            }
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#6B7068"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#FBFAF6"
+              }
+            },
+            "fontFamily": "DIN",
+            "fontSize": 8,
+            "outline": "BottomOnly"
+          }
+        ],
+        "values": [
+          {
+            "fontSize": 9,
+            "fontFamily": "DIN",
+            "fontColorPrimary": {
+              "solid": {
+                "color": "#1F2421"
+              }
+            },
+            "backColorPrimary": {
+              "solid": {
+                "color": "#FBFAF6"
+              }
+            },
+            "backColorSecondary": {
+              "solid": {
+                "color": "#FBFAF6"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#6B7068"
+              }
+            },
+            "textSize": 8,
+            "fontFamily": "DIN"
+          }
+        ],
+        "items": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#1F2421"
+              }
+            },
+            "textSize": 10,
+            "fontFamily": "DIN"
+          }
+        ],
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}

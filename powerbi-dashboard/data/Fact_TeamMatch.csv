@@ -1,0 +1,761 @@
+MatchID,Round,Date,TeamKey,Opponent,Venue,GoalsFor,GoalsAgainst,Result,Points,CleanSheet,MatchLabel
+1,1,2023-08-11,6,Manchester City,Home,0,3,L,0,0,vs Manchester City
+1,1,2023-08-11,13,Burnley,Away,3,0,W,3,1,@ Burnley
+2,1,2023-08-12,2,Nottingham Forest,Home,2,1,W,3,0,vs Nottingham Forest
+2,1,2023-08-12,16,Arsenal,Away,1,2,L,0,0,@ Arsenal
+3,1,2023-08-12,1,West Ham United,Home,1,1,D,1,0,vs West Ham United
+3,1,2023-08-12,19,AFC Bournemouth,Away,1,1,D,1,0,@ AFC Bournemouth
+4,1,2023-08-12,5,Luton Town,Home,4,1,W,3,0,vs Luton Town
+4,1,2023-08-12,12,Brighton & Hove Albion,Away,1,4,L,0,0,@ Brighton & Hove Albion
+5,1,2023-08-12,9,Fulham,Home,0,1,L,0,0,vs Fulham
+5,1,2023-08-12,10,Everton,Away,1,0,W,3,1,@ Everton
+6,1,2023-08-12,17,Crystal Palace,Home,0,1,L,0,0,vs Crystal Palace
+6,1,2023-08-12,8,Sheffield United,Away,1,0,W,3,1,@ Sheffield United
+7,1,2023-08-12,15,Aston Villa,Home,5,1,W,3,0,vs Aston Villa
+7,1,2023-08-12,3,Newcastle United,Away,1,5,L,0,0,@ Newcastle United
+8,1,2023-08-13,4,Tottenham Hotspur,Home,2,2,D,1,0,vs Tottenham Hotspur
+8,1,2023-08-13,18,Brentford,Away,2,2,D,1,0,@ Brentford
+9,1,2023-08-13,7,Liverpool,Home,1,1,D,1,0,vs Liverpool
+9,1,2023-08-13,11,Chelsea,Away,1,1,D,1,0,@ Chelsea
+10,1,2023-08-14,14,Wolverhampton Wanderers,Home,1,0,W,3,1,vs Wolverhampton Wanderers
+10,1,2023-08-14,20,Manchester United,Away,0,1,L,0,0,@ Manchester United
+11,2,2023-08-18,16,Sheffield United,Home,2,1,W,3,0,vs Sheffield United
+11,2,2023-08-18,17,Nottingham Forest,Away,1,2,L,0,0,@ Nottingham Forest
+12,2,2023-08-19,10,Brentford,Home,0,3,L,0,0,vs Brentford
+12,2,2023-08-19,4,Fulham,Away,3,0,W,3,1,@ Fulham
+13,2,2023-08-19,11,AFC Bournemouth,Home,3,1,W,3,0,vs AFC Bournemouth
+13,2,2023-08-19,1,Liverpool,Away,1,3,L,0,0,@ Liverpool
+14,2,2023-08-19,20,Brighton & Hove Albion,Home,1,4,L,0,0,vs Brighton & Hove Albion
+14,2,2023-08-19,5,Wolverhampton Wanderers,Away,4,1,W,3,0,@ Wolverhampton Wanderers
+15,2,2023-08-19,18,Manchester United,Home,2,0,W,3,1,vs Manchester United
+15,2,2023-08-19,14,Tottenham Hotspur,Away,0,2,L,0,0,@ Tottenham Hotspur
+16,2,2023-08-19,13,Newcastle United,Home,1,0,W,3,1,vs Newcastle United
+16,2,2023-08-19,15,Manchester City,Away,0,1,L,0,0,@ Manchester City
+17,2,2023-08-20,3,Everton,Home,4,0,W,3,1,vs Everton
+17,2,2023-08-20,9,Aston Villa,Away,0,4,L,0,0,@ Aston Villa
+18,2,2023-08-20,19,Chelsea,Home,3,1,W,3,0,vs Chelsea
+18,2,2023-08-20,7,West Ham United,Away,1,3,L,0,0,@ West Ham United
+19,2,2023-08-21,8,Arsenal,Home,0,1,L,0,0,vs Arsenal
+19,2,2023-08-21,2,Crystal Palace,Away,1,0,W,3,1,@ Crystal Palace
+20,3,2023-08-25,7,Luton Town,Home,3,0,W,3,1,vs Luton Town
+20,3,2023-08-25,12,Chelsea,Away,0,3,L,0,0,@ Chelsea
+21,3,2023-08-26,1,Tottenham Hotspur,Home,0,2,L,0,0,vs Tottenham Hotspur
+21,3,2023-08-26,18,AFC Bournemouth,Away,2,0,W,3,1,@ AFC Bournemouth
+22,3,2023-08-26,14,Nottingham Forest,Home,3,2,W,3,0,vs Nottingham Forest
+22,3,2023-08-26,16,Manchester United,Away,2,3,L,0,0,@ Manchester United
+23,3,2023-08-26,9,Wolverhampton Wanderers,Home,0,1,L,0,0,vs Wolverhampton Wanderers
+23,3,2023-08-26,20,Everton,Away,1,0,W,3,1,@ Everton
+24,3,2023-08-26,2,Fulham,Home,2,2,D,1,0,vs Fulham
+24,3,2023-08-26,10,Arsenal,Away,2,2,D,1,0,@ Arsenal
+25,3,2023-08-26,4,Crystal Palace,Home,1,1,D,1,0,vs Crystal Palace
+25,3,2023-08-26,8,Brentford,Away,1,1,D,1,0,@ Brentford
+26,3,2023-08-26,5,West Ham United,Home,1,3,L,0,0,vs West Ham United
+26,3,2023-08-26,19,Brighton & Hove Albion,Away,3,1,W,3,0,@ Brighton & Hove Albion
+27,3,2023-08-27,6,Aston Villa,Home,1,3,L,0,0,vs Aston Villa
+27,3,2023-08-27,3,Burnley,Away,3,1,W,3,0,@ Burnley
+28,3,2023-08-27,17,Manchester City,Home,1,2,L,0,0,vs Manchester City
+28,3,2023-08-27,13,Sheffield United,Away,2,1,W,3,0,@ Sheffield United
+29,3,2023-08-27,15,Liverpool,Home,1,2,L,0,0,vs Liverpool
+29,3,2023-08-27,11,Newcastle United,Away,2,1,W,3,0,@ Newcastle United
+30,4,2023-09-01,12,West Ham United,Home,1,2,L,0,0,vs West Ham United
+30,4,2023-09-01,19,Luton Town,Away,2,1,W,3,0,@ Luton Town
+31,4,2023-09-02,17,Everton,Home,2,2,D,1,0,vs Everton
+31,4,2023-09-02,9,Sheffield United,Away,2,2,D,1,0,@ Sheffield United
+32,4,2023-09-02,13,Fulham,Home,5,1,W,3,0,vs Fulham
+32,4,2023-09-02,10,Manchester City,Away,1,5,L,0,0,@ Manchester City
+33,4,2023-09-02,7,Nottingham Forest,Home,0,1,L,0,0,vs Nottingham Forest
+33,4,2023-09-02,16,Chelsea,Away,1,0,W,3,1,@ Chelsea
+34,4,2023-09-02,4,AFC Bournemouth,Home,2,2,D,1,0,vs AFC Bournemouth
+34,4,2023-09-02,1,Brentford,Away,2,2,D,1,0,@ Brentford
+35,4,2023-09-02,6,Tottenham Hotspur,Home,2,5,L,0,0,vs Tottenham Hotspur
+35,4,2023-09-02,18,Burnley,Away,5,2,W,3,0,@ Burnley
+36,4,2023-09-02,5,Newcastle United,Home,3,1,W,3,0,vs Newcastle United
+36,4,2023-09-02,15,Brighton & Hove Albion,Away,1,3,L,0,0,@ Brighton & Hove Albion
+37,4,2023-09-03,8,Wolverhampton Wanderers,Home,3,2,W,3,0,vs Wolverhampton Wanderers
+37,4,2023-09-03,20,Crystal Palace,Away,2,3,L,0,0,@ Crystal Palace
+38,4,2023-09-03,11,Aston Villa,Home,3,0,W,3,1,vs Aston Villa
+38,4,2023-09-03,3,Liverpool,Away,0,3,L,0,0,@ Liverpool
+39,4,2023-09-03,2,Manchester United,Home,3,1,W,3,0,vs Manchester United
+39,4,2023-09-03,14,Arsenal,Away,1,3,L,0,0,@ Arsenal
+40,5,2023-09-16,20,Liverpool,Home,1,3,L,0,0,vs Liverpool
+40,5,2023-09-16,11,Wolverhampton Wanderers,Away,3,1,W,3,0,@ Wolverhampton Wanderers
+41,5,2023-09-16,18,Sheffield United,Home,2,1,W,3,0,vs Sheffield United
+41,5,2023-09-16,17,Tottenham Hotspur,Away,1,2,L,0,0,@ Tottenham Hotspur
+42,5,2023-09-16,3,Crystal Palace,Home,3,1,W,3,0,vs Crystal Palace
+42,5,2023-09-16,8,Aston Villa,Away,1,3,L,0,0,@ Aston Villa
+43,5,2023-09-16,10,Luton Town,Home,1,0,W,3,1,vs Luton Town
+43,5,2023-09-16,12,Fulham,Away,0,1,L,0,0,@ Fulham
+44,5,2023-09-16,14,Brighton & Hove Albion,Home,1,3,L,0,0,vs Brighton & Hove Albion
+44,5,2023-09-16,5,Manchester United,Away,3,1,W,3,0,@ Manchester United
+45,5,2023-09-16,19,Manchester City,Home,1,3,L,0,0,vs Manchester City
+45,5,2023-09-16,13,West Ham United,Away,3,1,W,3,0,@ West Ham United
+46,5,2023-09-16,15,Brentford,Home,1,0,W,3,1,vs Brentford
+46,5,2023-09-16,4,Newcastle United,Away,0,1,L,0,0,@ Newcastle United
+47,5,2023-09-17,1,Chelsea,Home,0,0,D,1,1,vs Chelsea
+47,5,2023-09-17,7,AFC Bournemouth,Away,0,0,D,1,1,@ AFC Bournemouth
+48,5,2023-09-17,9,Arsenal,Home,0,1,L,0,0,vs Arsenal
+48,5,2023-09-17,2,Everton,Away,1,0,W,3,1,@ Everton
+49,5,2023-09-18,16,Burnley,Home,1,1,D,1,0,vs Burnley
+49,5,2023-09-18,6,Nottingham Forest,Away,1,1,D,1,0,@ Nottingham Forest
+50,6,2023-09-23,8,Fulham,Home,0,0,D,1,1,vs Fulham
+50,6,2023-09-23,10,Crystal Palace,Away,0,0,D,1,1,@ Crystal Palace
+51,6,2023-09-23,12,Wolverhampton Wanderers,Home,1,1,D,1,0,vs Wolverhampton Wanderers
+51,6,2023-09-23,20,Luton Town,Away,1,1,D,1,0,@ Luton Town
+52,6,2023-09-23,13,Nottingham Forest,Home,2,0,W,3,1,vs Nottingham Forest
+52,6,2023-09-23,16,Manchester City,Away,0,2,L,0,0,@ Manchester City
+53,6,2023-09-23,4,Everton,Home,1,3,L,0,0,vs Everton
+53,6,2023-09-23,9,Brentford,Away,3,1,W,3,0,@ Brentford
+54,6,2023-09-23,6,Manchester United,Home,0,1,L,0,0,vs Manchester United
+54,6,2023-09-23,14,Burnley,Away,1,0,W,3,1,@ Burnley
+55,6,2023-09-24,2,Tottenham Hotspur,Home,2,2,D,1,0,vs Tottenham Hotspur
+55,6,2023-09-24,18,Arsenal,Away,2,2,D,1,0,@ Arsenal
+56,6,2023-09-24,5,AFC Bournemouth,Home,3,1,W,3,0,vs AFC Bournemouth
+56,6,2023-09-24,1,Brighton & Hove Albion,Away,1,3,L,0,0,@ Brighton & Hove Albion
+57,6,2023-09-24,7,Aston Villa,Home,0,1,L,0,0,vs Aston Villa
+57,6,2023-09-24,3,Chelsea,Away,1,0,W,3,1,@ Chelsea
+58,6,2023-09-24,11,West Ham United,Home,3,1,W,3,0,vs West Ham United
+58,6,2023-09-24,19,Liverpool,Away,1,3,L,0,0,@ Liverpool
+59,6,2023-09-24,17,Newcastle United,Home,0,8,L,0,0,vs Newcastle United
+59,6,2023-09-24,15,Sheffield United,Away,8,0,W,3,1,@ Sheffield United
+60,7,2023-09-30,3,Brighton & Hove Albion,Home,6,1,W,3,0,vs Brighton & Hove Albion
+60,7,2023-09-30,5,Aston Villa,Away,1,6,L,0,0,@ Aston Villa
+61,7,2023-09-30,20,Manchester City,Home,2,1,W,3,0,vs Manchester City
+61,7,2023-09-30,13,Wolverhampton Wanderers,Away,1,2,L,0,0,@ Wolverhampton Wanderers
+62,7,2023-09-30,19,Sheffield United,Home,2,0,W,3,1,vs Sheffield United
+62,7,2023-09-30,17,West Ham United,Away,0,2,L,0,0,@ West Ham United
+63,7,2023-09-30,15,Burnley,Home,2,0,W,3,1,vs Burnley
+63,7,2023-09-30,6,Newcastle United,Away,0,2,L,0,0,@ Newcastle United
+64,7,2023-09-30,1,Arsenal,Home,0,4,L,0,0,vs Arsenal
+64,7,2023-09-30,2,AFC Bournemouth,Away,4,0,W,3,1,@ AFC Bournemouth
+65,7,2023-09-30,9,Luton Town,Home,1,2,L,0,0,vs Luton Town
+65,7,2023-09-30,12,Everton,Away,2,1,W,3,0,@ Everton
+66,7,2023-09-30,14,Crystal Palace,Home,0,1,L,0,0,vs Crystal Palace
+66,7,2023-09-30,8,Manchester United,Away,1,0,W,3,1,@ Manchester United
+67,7,2023-09-30,18,Liverpool,Home,2,1,W,3,0,vs Liverpool
+67,7,2023-09-30,11,Tottenham Hotspur,Away,1,2,L,0,0,@ Tottenham Hotspur
+68,7,2023-10-01,16,Brentford,Home,1,1,D,1,0,vs Brentford
+68,7,2023-10-01,4,Nottingham Forest,Away,1,1,D,1,0,@ Nottingham Forest
+69,7,2023-10-02,10,Chelsea,Home,0,2,L,0,0,vs Chelsea
+69,7,2023-10-02,7,Fulham,Away,2,0,W,3,1,@ Fulham
+70,2,2023-10-03,12,Burnley,Home,1,2,L,0,0,vs Burnley
+70,2,2023-10-03,6,Luton Town,Away,2,1,W,3,0,@ Luton Town
+71,8,2023-10-07,12,Tottenham Hotspur,Home,0,1,L,0,0,vs Tottenham Hotspur
+71,8,2023-10-07,18,Luton Town,Away,1,0,W,3,1,@ Luton Town
+72,8,2023-10-07,14,Brentford,Home,2,1,W,3,0,vs Brentford
+72,8,2023-10-07,4,Manchester United,Away,1,2,L,0,0,@ Manchester United
+73,8,2023-10-07,10,Sheffield United,Home,3,1,W,3,0,vs Sheffield United
+73,8,2023-10-07,17,Fulham,Away,1,3,L,0,0,@ Fulham
+74,8,2023-10-07,6,Chelsea,Home,1,4,L,0,0,vs Chelsea
+74,8,2023-10-07,7,Burnley,Away,4,1,W,3,0,@ Burnley
+75,8,2023-10-07,9,AFC Bournemouth,Home,3,0,W,3,1,vs AFC Bournemouth
+75,8,2023-10-07,1,Everton,Away,0,3,L,0,0,@ Everton
+76,8,2023-10-07,8,Nottingham Forest,Home,0,0,D,1,1,vs Nottingham Forest
+76,8,2023-10-07,16,Crystal Palace,Away,0,0,D,1,1,@ Crystal Palace
+77,8,2023-10-08,5,Liverpool,Home,2,2,D,1,0,vs Liverpool
+77,8,2023-10-08,11,Brighton & Hove Albion,Away,2,2,D,1,0,@ Brighton & Hove Albion
+78,8,2023-10-08,19,Newcastle United,Home,2,2,D,1,0,vs Newcastle United
+78,8,2023-10-08,15,West Ham United,Away,2,2,D,1,0,@ West Ham United
+79,8,2023-10-08,20,Aston Villa,Home,1,1,D,1,0,vs Aston Villa
+79,8,2023-10-08,3,Wolverhampton Wanderers,Away,1,1,D,1,0,@ Wolverhampton Wanderers
+80,8,2023-10-08,2,Manchester City,Home,1,0,W,3,1,vs Manchester City
+80,8,2023-10-08,13,Arsenal,Away,0,1,L,0,0,@ Arsenal
+81,9,2023-10-21,11,Everton,Home,2,0,W,3,1,vs Everton
+81,9,2023-10-21,9,Liverpool,Away,0,2,L,0,0,@ Liverpool
+82,9,2023-10-21,15,Crystal Palace,Home,4,0,W,3,1,vs Crystal Palace
+82,9,2023-10-21,8,Newcastle United,Away,0,4,L,0,0,@ Newcastle United
+83,9,2023-10-21,16,Luton Town,Home,2,2,D,1,0,vs Luton Town
+83,9,2023-10-21,12,Nottingham Forest,Away,2,2,D,1,0,@ Nottingham Forest
+84,9,2023-10-21,4,Burnley,Home,3,0,W,3,1,vs Burnley
+84,9,2023-10-21,6,Brentford,Away,0,3,L,0,0,@ Brentford
+85,9,2023-10-21,1,Wolverhampton Wanderers,Home,1,2,L,0,0,vs Wolverhampton Wanderers
+85,9,2023-10-21,20,AFC Bournemouth,Away,2,1,W,3,0,@ AFC Bournemouth
+86,9,2023-10-21,13,Brighton & Hove Albion,Home,2,1,W,3,0,vs Brighton & Hove Albion
+86,9,2023-10-21,5,Manchester City,Away,1,2,L,0,0,@ Manchester City
+87,9,2023-10-21,7,Arsenal,Home,2,2,D,1,0,vs Arsenal
+87,9,2023-10-21,2,Chelsea,Away,2,2,D,1,0,@ Chelsea
+88,9,2023-10-21,17,Manchester United,Home,1,2,L,0,0,vs Manchester United
+88,9,2023-10-21,14,Sheffield United,Away,2,1,W,3,0,@ Sheffield United
+89,9,2023-10-22,3,West Ham United,Home,4,1,W,3,0,vs West Ham United
+89,9,2023-10-22,19,Aston Villa,Away,1,4,L,0,0,@ Aston Villa
+90,9,2023-10-23,18,Fulham,Home,2,0,W,3,1,vs Fulham
+90,9,2023-10-23,10,Tottenham Hotspur,Away,0,2,L,0,0,@ Tottenham Hotspur
+91,10,2023-10-27,8,Tottenham Hotspur,Home,1,2,L,0,0,vs Tottenham Hotspur
+91,10,2023-10-27,18,Crystal Palace,Away,2,1,W,3,0,@ Crystal Palace
+92,10,2023-10-28,7,Brentford,Home,0,2,L,0,0,vs Brentford
+92,10,2023-10-28,4,Chelsea,Away,2,0,W,3,1,@ Chelsea
+93,10,2023-10-28,2,Sheffield United,Home,5,0,W,3,1,vs Sheffield United
+93,10,2023-10-28,17,Arsenal,Away,0,5,L,0,0,@ Arsenal
+94,10,2023-10-28,1,Burnley,Home,2,1,W,3,0,vs Burnley
+94,10,2023-10-28,6,AFC Bournemouth,Away,1,2,L,0,0,@ AFC Bournemouth
+95,10,2023-10-28,20,Newcastle United,Home,2,2,D,1,0,vs Newcastle United
+95,10,2023-10-28,15,Wolverhampton Wanderers,Away,2,2,D,1,0,@ Wolverhampton Wanderers
+96,10,2023-10-29,19,Everton,Home,0,1,L,0,0,vs Everton
+96,10,2023-10-29,9,West Ham United,Away,1,0,W,3,1,@ West Ham United
+97,10,2023-10-29,3,Luton Town,Home,3,1,W,3,0,vs Luton Town
+97,10,2023-10-29,12,Aston Villa,Away,1,3,L,0,0,@ Aston Villa
+98,10,2023-10-29,5,Fulham,Home,1,1,D,1,0,vs Fulham
+98,10,2023-10-29,10,Brighton & Hove Albion,Away,1,1,D,1,0,@ Brighton & Hove Albion
+99,10,2023-10-29,11,Nottingham Forest,Home,3,0,W,3,1,vs Nottingham Forest
+99,10,2023-10-29,16,Liverpool,Away,0,3,L,0,0,@ Liverpool
+100,10,2023-10-29,14,Manchester City,Home,0,3,L,0,0,vs Manchester City
+100,10,2023-10-29,13,Manchester United,Away,3,0,W,3,1,@ Manchester United
+101,11,2023-11-04,10,Manchester United,Home,0,1,L,0,0,vs Manchester United
+101,11,2023-11-04,14,Fulham,Away,1,0,W,3,1,@ Fulham
+102,11,2023-11-04,4,West Ham United,Home,3,2,W,3,0,vs West Ham United
+102,11,2023-11-04,19,Brentford,Away,2,3,L,0,0,@ Brentford
+103,11,2023-11-04,6,Crystal Palace,Home,0,2,L,0,0,vs Crystal Palace
+103,11,2023-11-04,8,Burnley,Away,2,0,W,3,1,@ Burnley
+104,11,2023-11-04,9,Brighton & Hove Albion,Home,1,1,D,1,0,vs Brighton & Hove Albion
+104,11,2023-11-04,5,Everton,Away,1,1,D,1,0,@ Everton
+105,11,2023-11-04,13,AFC Bournemouth,Home,6,1,W,3,0,vs AFC Bournemouth
+105,11,2023-11-04,1,Manchester City,Away,1,6,L,0,0,@ Manchester City
+106,11,2023-11-04,17,Wolverhampton Wanderers,Home,2,1,W,3,0,vs Wolverhampton Wanderers
+106,11,2023-11-04,20,Sheffield United,Away,1,2,L,0,0,@ Sheffield United
+107,11,2023-11-04,15,Arsenal,Home,1,0,W,3,1,vs Arsenal
+107,11,2023-11-04,2,Newcastle United,Away,0,1,L,0,0,@ Newcastle United
+108,11,2023-11-05,16,Aston Villa,Home,2,0,W,3,1,vs Aston Villa
+108,11,2023-11-05,3,Nottingham Forest,Away,0,2,L,0,0,@ Nottingham Forest
+109,11,2023-11-05,12,Liverpool,Home,1,1,D,1,0,vs Liverpool
+109,11,2023-11-05,11,Luton Town,Away,1,1,D,1,0,@ Luton Town
+110,11,2023-11-06,18,Chelsea,Home,1,4,L,0,0,vs Chelsea
+110,11,2023-11-06,7,Tottenham Hotspur,Away,4,1,W,3,0,@ Tottenham Hotspur
+111,12,2023-11-11,20,Tottenham Hotspur,Home,2,1,W,3,0,vs Tottenham Hotspur
+111,12,2023-11-11,18,Wolverhampton Wanderers,Away,1,2,L,0,0,@ Wolverhampton Wanderers
+112,12,2023-11-11,2,Burnley,Home,3,1,W,3,0,vs Burnley
+112,12,2023-11-11,6,Arsenal,Away,1,3,L,0,0,@ Arsenal
+113,12,2023-11-11,8,Everton,Home,2,3,L,0,0,vs Everton
+113,12,2023-11-11,9,Crystal Palace,Away,3,2,W,3,0,@ Crystal Palace
+114,12,2023-11-11,14,Luton Town,Home,1,0,W,3,1,vs Luton Town
+114,12,2023-11-11,12,Manchester United,Away,0,1,L,0,0,@ Manchester United
+115,12,2023-11-11,1,Newcastle United,Home,2,0,W,3,1,vs Newcastle United
+115,12,2023-11-11,15,AFC Bournemouth,Away,0,2,L,0,0,@ AFC Bournemouth
+116,12,2023-11-12,3,Fulham,Home,3,1,W,3,0,vs Fulham
+116,12,2023-11-12,10,Aston Villa,Away,1,3,L,0,0,@ Aston Villa
+117,12,2023-11-12,5,Sheffield United,Home,1,1,D,1,0,vs Sheffield United
+117,12,2023-11-12,17,Brighton & Hove Albion,Away,1,1,D,1,0,@ Brighton & Hove Albion
+118,12,2023-11-12,11,Brentford,Home,3,0,W,3,1,vs Brentford
+118,12,2023-11-12,4,Liverpool,Away,0,3,L,0,0,@ Liverpool
+119,12,2023-11-12,19,Nottingham Forest,Home,3,2,W,3,0,vs Nottingham Forest
+119,12,2023-11-12,16,West Ham United,Away,2,3,L,0,0,@ West Ham United
+120,12,2023-11-12,7,Manchester City,Home,4,4,D,1,0,vs Manchester City
+120,12,2023-11-12,13,Chelsea,Away,4,4,D,1,0,@ Chelsea
+121,13,2023-11-25,13,Liverpool,Home,1,1,D,1,0,vs Liverpool
+121,13,2023-11-25,11,Manchester City,Away,1,1,D,1,0,@ Manchester City
+122,13,2023-11-25,6,West Ham United,Home,1,2,L,0,0,vs West Ham United
+122,13,2023-11-25,19,Burnley,Away,2,1,W,3,0,@ Burnley
+123,13,2023-11-25,12,Crystal Palace,Home,2,1,W,3,0,vs Crystal Palace
+123,13,2023-11-25,8,Luton Town,Away,1,2,L,0,0,@ Luton Town
+124,13,2023-11-25,15,Chelsea,Home,4,1,W,3,0,vs Chelsea
+124,13,2023-11-25,7,Newcastle United,Away,1,4,L,0,0,@ Newcastle United
+125,13,2023-11-25,16,Brighton & Hove Albion,Home,2,3,L,0,0,vs Brighton & Hove Albion
+125,13,2023-11-25,5,Nottingham Forest,Away,3,2,W,3,0,@ Nottingham Forest
+126,13,2023-11-25,17,AFC Bournemouth,Home,1,3,L,0,0,vs AFC Bournemouth
+126,13,2023-11-25,1,Sheffield United,Away,3,1,W,3,0,@ Sheffield United
+127,13,2023-11-25,4,Arsenal,Home,0,1,L,0,0,vs Arsenal
+127,13,2023-11-25,2,Brentford,Away,1,0,W,3,1,@ Brentford
+128,13,2023-11-26,18,Aston Villa,Home,1,2,L,0,0,vs Aston Villa
+128,13,2023-11-26,3,Tottenham Hotspur,Away,2,1,W,3,0,@ Tottenham Hotspur
+129,13,2023-11-26,9,Manchester United,Home,0,3,L,0,0,vs Manchester United
+129,13,2023-11-26,14,Everton,Away,3,0,W,3,1,@ Everton
+130,13,2023-11-27,10,Wolverhampton Wanderers,Home,3,2,W,3,0,vs Wolverhampton Wanderers
+130,13,2023-11-27,20,Fulham,Away,2,3,L,0,0,@ Fulham
+131,14,2023-12-02,6,Sheffield United,Home,5,0,W,3,1,vs Sheffield United
+131,14,2023-12-02,17,Burnley,Away,0,5,L,0,0,@ Burnley
+132,14,2023-12-02,4,Luton Town,Home,3,1,W,3,0,vs Luton Town
+132,14,2023-12-02,12,Brentford,Away,1,3,L,0,0,@ Brentford
+133,14,2023-12-02,2,Wolverhampton Wanderers,Home,2,1,W,3,0,vs Wolverhampton Wanderers
+133,14,2023-12-02,20,Arsenal,Away,1,2,L,0,0,@ Arsenal
+134,14,2023-12-02,16,Everton,Home,0,1,L,0,0,vs Everton
+134,14,2023-12-02,9,Nottingham Forest,Away,1,0,W,3,1,@ Nottingham Forest
+135,14,2023-12-02,15,Manchester United,Home,1,0,W,3,1,vs Manchester United
+135,14,2023-12-02,14,Newcastle United,Away,0,1,L,0,0,@ Newcastle United
+136,14,2023-12-03,1,Aston Villa,Home,2,2,D,1,0,vs Aston Villa
+136,14,2023-12-03,3,AFC Bournemouth,Away,2,2,D,1,0,@ AFC Bournemouth
+137,14,2023-12-03,7,Brighton & Hove Albion,Home,3,2,W,3,0,vs Brighton & Hove Albion
+137,14,2023-12-03,5,Chelsea,Away,2,3,L,0,0,@ Chelsea
+138,14,2023-12-03,11,Fulham,Home,4,3,W,3,0,vs Fulham
+138,14,2023-12-03,10,Liverpool,Away,3,4,L,0,0,@ Liverpool
+139,14,2023-12-03,19,Crystal Palace,Home,1,1,D,1,0,vs Crystal Palace
+139,14,2023-12-03,8,West Ham United,Away,1,1,D,1,0,@ West Ham United
+140,14,2023-12-03,13,Tottenham Hotspur,Home,3,3,D,1,0,vs Tottenham Hotspur
+140,14,2023-12-03,18,Manchester City,Away,3,3,D,1,0,@ Manchester City
+141,15,2023-12-05,20,Burnley,Home,1,0,W,3,1,vs Burnley
+141,15,2023-12-05,6,Wolverhampton Wanderers,Away,0,1,L,0,0,@ Wolverhampton Wanderers
+142,15,2023-12-05,12,Arsenal,Home,3,4,L,0,0,vs Arsenal
+142,15,2023-12-05,2,Luton Town,Away,4,3,W,3,0,@ Luton Town
+143,15,2023-12-06,17,Liverpool,Home,0,2,L,0,0,vs Liverpool
+143,15,2023-12-06,11,Sheffield United,Away,2,0,W,3,1,@ Sheffield United
+144,15,2023-12-06,10,Nottingham Forest,Home,5,0,W,3,1,vs Nottingham Forest
+144,15,2023-12-06,16,Fulham,Away,0,5,L,0,0,@ Fulham
+145,15,2023-12-06,8,AFC Bournemouth,Home,0,2,L,0,0,vs AFC Bournemouth
+145,15,2023-12-06,1,Crystal Palace,Away,2,0,W,3,1,@ Crystal Palace
+146,15,2023-12-06,5,Brentford,Home,2,1,W,3,0,vs Brentford
+146,15,2023-12-06,4,Brighton & Hove Albion,Away,1,2,L,0,0,@ Brighton & Hove Albion
+147,15,2023-12-06,3,Manchester City,Home,1,0,W,3,1,vs Manchester City
+147,15,2023-12-06,13,Aston Villa,Away,0,1,L,0,0,@ Aston Villa
+148,15,2023-12-06,14,Chelsea,Home,2,1,W,3,0,vs Chelsea
+148,15,2023-12-06,7,Manchester United,Away,1,2,L,0,0,@ Manchester United
+149,15,2023-12-07,9,Newcastle United,Home,3,0,W,3,1,vs Newcastle United
+149,15,2023-12-07,15,Everton,Away,0,3,L,0,0,@ Everton
+150,15,2023-12-07,18,West Ham United,Home,1,2,L,0,0,vs West Ham United
+150,15,2023-12-07,19,Tottenham Hotspur,Away,2,1,W,3,0,@ Tottenham Hotspur
+151,16,2023-12-09,8,Liverpool,Home,1,2,L,0,0,vs Liverpool
+151,16,2023-12-09,11,Crystal Palace,Away,2,1,W,3,0,@ Crystal Palace
+152,16,2023-12-09,5,Burnley,Home,1,1,D,1,0,vs Burnley
+152,16,2023-12-09,6,Brighton & Hove Albion,Away,1,1,D,1,0,@ Brighton & Hove Albion
+153,16,2023-12-09,14,AFC Bournemouth,Home,0,3,L,0,0,vs AFC Bournemouth
+153,16,2023-12-09,1,Manchester United,Away,3,0,W,3,1,@ Manchester United
+154,16,2023-12-09,17,Brentford,Home,1,0,W,3,1,vs Brentford
+154,16,2023-12-09,4,Sheffield United,Away,0,1,L,0,0,@ Sheffield United
+155,16,2023-12-09,20,Nottingham Forest,Home,1,1,D,1,0,vs Nottingham Forest
+155,16,2023-12-09,16,Wolverhampton Wanderers,Away,1,1,D,1,0,@ Wolverhampton Wanderers
+156,16,2023-12-09,3,Arsenal,Home,1,0,W,3,1,vs Arsenal
+156,16,2023-12-09,2,Aston Villa,Away,0,1,L,0,0,@ Aston Villa
+157,16,2023-12-10,9,Chelsea,Home,2,0,W,3,1,vs Chelsea
+157,16,2023-12-10,7,Everton,Away,0,2,L,0,0,@ Everton
+158,16,2023-12-10,10,West Ham United,Home,5,0,W,3,1,vs West Ham United
+158,16,2023-12-10,19,Fulham,Away,0,5,L,0,0,@ Fulham
+159,16,2023-12-10,12,Manchester City,Home,1,2,L,0,0,vs Manchester City
+159,16,2023-12-10,13,Luton Town,Away,2,1,W,3,0,@ Luton Town
+160,16,2023-12-10,18,Newcastle United,Home,4,1,W,3,0,vs Newcastle United
+160,16,2023-12-10,15,Tottenham Hotspur,Away,1,4,L,0,0,@ Tottenham Hotspur
+161,17,2023-12-15,16,Tottenham Hotspur,Home,0,2,L,0,0,vs Tottenham Hotspur
+161,17,2023-12-15,18,Nottingham Forest,Away,2,0,W,3,1,@ Nottingham Forest
+162,17,2023-12-16,7,Sheffield United,Home,2,0,W,3,1,vs Sheffield United
+162,17,2023-12-16,17,Chelsea,Away,0,2,L,0,0,@ Chelsea
+163,17,2023-12-16,13,Crystal Palace,Home,2,2,D,1,0,vs Crystal Palace
+163,17,2023-12-16,8,Manchester City,Away,2,2,D,1,0,@ Manchester City
+164,17,2023-12-16,15,Fulham,Home,3,0,W,3,1,vs Fulham
+164,17,2023-12-16,10,Newcastle United,Away,0,3,L,0,0,@ Newcastle United
+165,17,2023-12-16,6,Everton,Home,0,2,L,0,0,vs Everton
+165,17,2023-12-16,9,Burnley,Away,2,0,W,3,1,@ Burnley
+166,17,2023-12-17,4,Aston Villa,Home,1,2,L,0,0,vs Aston Villa
+166,17,2023-12-17,3,Brentford,Away,2,1,W,3,0,@ Brentford
+167,17,2023-12-17,19,Wolverhampton Wanderers,Home,3,0,W,3,1,vs Wolverhampton Wanderers
+167,17,2023-12-17,20,West Ham United,Away,0,3,L,0,0,@ West Ham United
+168,17,2023-12-17,2,Brighton & Hove Albion,Home,2,0,W,3,1,vs Brighton & Hove Albion
+168,17,2023-12-17,5,Arsenal,Away,0,2,L,0,0,@ Arsenal
+169,17,2023-12-17,11,Manchester United,Home,0,0,D,1,1,vs Manchester United
+169,17,2023-12-17,14,Liverpool,Away,0,0,D,1,1,@ Liverpool
+170,18,2023-12-21,8,Brighton & Hove Albion,Home,1,1,D,1,0,vs Brighton & Hove Albion
+170,18,2023-12-21,5,Crystal Palace,Away,1,1,D,1,0,@ Crystal Palace
+171,18,2023-12-22,3,Sheffield United,Home,1,1,D,1,0,vs Sheffield United
+171,18,2023-12-22,17,Aston Villa,Away,1,1,D,1,0,@ Aston Villa
+172,18,2023-12-23,19,Manchester United,Home,2,0,W,3,1,vs Manchester United
+172,18,2023-12-23,14,West Ham United,Away,0,2,L,0,0,@ West Ham United
+173,18,2023-12-23,10,Burnley,Home,0,2,L,0,0,vs Burnley
+173,18,2023-12-23,6,Fulham,Away,2,0,W,3,1,@ Fulham
+174,18,2023-12-23,12,Newcastle United,Home,1,0,W,3,1,vs Newcastle United
+174,18,2023-12-23,15,Luton Town,Away,0,1,L,0,0,@ Luton Town
+175,18,2023-12-23,16,AFC Bournemouth,Home,2,3,L,0,0,vs AFC Bournemouth
+175,18,2023-12-23,1,Nottingham Forest,Away,3,2,W,3,0,@ Nottingham Forest
+176,18,2023-12-23,18,Everton,Home,2,1,W,3,0,vs Everton
+176,18,2023-12-23,9,Tottenham Hotspur,Away,1,2,L,0,0,@ Tottenham Hotspur
+177,18,2023-12-23,11,Arsenal,Home,1,1,D,1,0,vs Arsenal
+177,18,2023-12-23,2,Liverpool,Away,1,1,D,1,0,@ Liverpool
+178,18,2023-12-24,20,Chelsea,Home,2,1,W,3,0,vs Chelsea
+178,18,2023-12-24,7,Wolverhampton Wanderers,Away,1,2,L,0,0,@ Wolverhampton Wanderers
+179,19,2023-12-26,15,Nottingham Forest,Home,1,3,L,0,0,vs Nottingham Forest
+179,19,2023-12-26,16,Newcastle United,Away,3,1,W,3,0,@ Newcastle United
+180,19,2023-12-26,1,Fulham,Home,3,0,W,3,1,vs Fulham
+180,19,2023-12-26,10,AFC Bournemouth,Away,0,3,L,0,0,@ AFC Bournemouth
+181,19,2023-12-26,17,Luton Town,Home,2,3,L,0,0,vs Luton Town
+181,19,2023-12-26,12,Sheffield United,Away,3,2,W,3,0,@ Sheffield United
+182,19,2023-12-26,6,Liverpool,Home,0,2,L,0,0,vs Liverpool
+182,19,2023-12-26,11,Burnley,Away,2,0,W,3,1,@ Burnley
+183,19,2023-12-26,14,Aston Villa,Home,3,2,W,3,0,vs Aston Villa
+183,19,2023-12-26,3,Manchester United,Away,2,3,L,0,0,@ Manchester United
+184,19,2023-12-27,4,Wolverhampton Wanderers,Home,1,4,L,0,0,vs Wolverhampton Wanderers
+184,19,2023-12-27,20,Brentford,Away,4,1,W,3,0,@ Brentford
+185,19,2023-12-27,7,Crystal Palace,Home,2,1,W,3,0,vs Crystal Palace
+185,19,2023-12-27,8,Chelsea,Away,1,2,L,0,0,@ Chelsea
+186,19,2023-12-27,9,Manchester City,Home,1,3,L,0,0,vs Manchester City
+186,19,2023-12-27,13,Everton,Away,3,1,W,3,0,@ Everton
+187,19,2023-12-28,5,Tottenham Hotspur,Home,4,2,W,3,0,vs Tottenham Hotspur
+187,19,2023-12-28,18,Brighton & Hove Albion,Away,2,4,L,0,0,@ Brighton & Hove Albion
+188,19,2023-12-28,2,West Ham United,Home,0,2,L,0,0,vs West Ham United
+188,19,2023-12-28,19,Arsenal,Away,2,0,W,3,1,@ Arsenal
+189,20,2023-12-30,12,Chelsea,Home,2,3,L,0,0,vs Chelsea
+189,20,2023-12-30,7,Luton Town,Away,3,2,W,3,0,@ Luton Town
+190,20,2023-12-30,20,Everton,Home,3,0,W,3,1,vs Everton
+190,20,2023-12-30,9,Wolverhampton Wanderers,Away,0,3,L,0,0,@ Wolverhampton Wanderers
+191,20,2023-12-30,13,Sheffield United,Home,2,0,W,3,1,vs Sheffield United
+191,20,2023-12-30,17,Manchester City,Away,0,2,L,0,0,@ Manchester City
+192,20,2023-12-30,3,Burnley,Home,3,2,W,3,0,vs Burnley
+192,20,2023-12-30,6,Aston Villa,Away,2,3,L,0,0,@ Aston Villa
+193,20,2023-12-30,8,Brentford,Home,3,1,W,3,0,vs Brentford
+193,20,2023-12-30,4,Crystal Palace,Away,1,3,L,0,0,@ Crystal Palace
+194,20,2023-12-30,16,Manchester United,Home,2,1,W,3,0,vs Manchester United
+194,20,2023-12-30,14,Nottingham Forest,Away,1,2,L,0,0,@ Nottingham Forest
+195,20,2023-12-31,10,Arsenal,Home,2,1,W,3,0,vs Arsenal
+195,20,2023-12-31,2,Fulham,Away,1,2,L,0,0,@ Fulham
+196,20,2023-12-31,18,AFC Bournemouth,Home,3,1,W,3,0,vs AFC Bournemouth
+196,20,2023-12-31,1,Tottenham Hotspur,Away,1,3,L,0,0,@ Tottenham Hotspur
+197,20,2024-01-01,11,Newcastle United,Home,4,2,W,3,0,vs Newcastle United
+197,20,2024-01-01,15,Liverpool,Away,2,4,L,0,0,@ Liverpool
+198,20,2024-01-02,19,Brighton & Hove Albion,Home,0,0,D,1,1,vs Brighton & Hove Albion
+198,20,2024-01-02,5,West Ham United,Away,0,0,D,1,1,@ West Ham United
+199,21,2024-01-12,6,Luton Town,Home,1,1,D,1,0,vs Luton Town
+199,21,2024-01-12,12,Burnley,Away,1,1,D,1,0,@ Burnley
+200,21,2024-01-13,7,Fulham,Home,1,0,W,3,1,vs Fulham
+200,21,2024-01-13,10,Chelsea,Away,0,1,L,0,0,@ Chelsea
+201,21,2024-01-13,15,Manchester City,Home,2,3,L,0,0,vs Manchester City
+201,21,2024-01-13,13,Newcastle United,Away,3,2,W,3,0,@ Newcastle United
+202,21,2024-01-14,9,Aston Villa,Home,0,0,D,1,1,vs Aston Villa
+202,21,2024-01-14,3,Everton,Away,0,0,D,1,1,@ Everton
+203,21,2024-01-14,14,Tottenham Hotspur,Home,2,2,D,1,0,vs Tottenham Hotspur
+203,21,2024-01-14,18,Manchester United,Away,2,2,D,1,0,@ Manchester United
+204,21,2024-01-20,2,Crystal Palace,Home,5,0,W,3,1,vs Crystal Palace
+204,21,2024-01-20,8,Arsenal,Away,0,5,L,0,0,@ Arsenal
+205,21,2024-01-20,4,Nottingham Forest,Home,3,2,W,3,0,vs Nottingham Forest
+205,21,2024-01-20,16,Brentford,Away,2,3,L,0,0,@ Brentford
+206,21,2024-01-21,17,West Ham United,Home,2,2,D,1,0,vs West Ham United
+206,21,2024-01-21,19,Sheffield United,Away,2,2,D,1,0,@ Sheffield United
+207,21,2024-01-21,1,Liverpool,Home,0,4,L,0,0,vs Liverpool
+207,21,2024-01-21,11,AFC Bournemouth,Away,4,0,W,3,1,@ AFC Bournemouth
+208,21,2024-01-22,5,Wolverhampton Wanderers,Home,0,0,D,1,1,vs Wolverhampton Wanderers
+208,21,2024-01-22,20,Brighton & Hove Albion,Away,0,0,D,1,1,@ Brighton & Hove Albion
+209,22,2024-01-30,16,Arsenal,Home,1,2,L,0,0,vs Arsenal
+209,22,2024-01-30,2,Nottingham Forest,Away,2,1,W,3,0,@ Nottingham Forest
+210,22,2024-01-30,10,Everton,Home,0,0,D,1,1,vs Everton
+210,22,2024-01-30,9,Fulham,Away,0,0,D,1,1,@ Fulham
+211,22,2024-01-30,12,Brighton & Hove Albion,Home,4,0,W,3,1,vs Brighton & Hove Albion
+211,22,2024-01-30,5,Luton Town,Away,0,4,L,0,0,@ Luton Town
+212,22,2024-01-30,8,Sheffield United,Home,3,2,W,3,0,vs Sheffield United
+212,22,2024-01-30,17,Crystal Palace,Away,2,3,L,0,0,@ Crystal Palace
+213,22,2024-01-30,3,Newcastle United,Home,1,3,L,0,0,vs Newcastle United
+213,22,2024-01-30,15,Aston Villa,Away,3,1,W,3,0,@ Aston Villa
+214,22,2024-01-31,18,Brentford,Home,3,2,W,3,0,vs Brentford
+214,22,2024-01-31,4,Tottenham Hotspur,Away,2,3,L,0,0,@ Tottenham Hotspur
+215,22,2024-01-31,13,Burnley,Home,3,1,W,3,0,vs Burnley
+215,22,2024-01-31,6,Manchester City,Away,1,3,L,0,0,@ Manchester City
+216,22,2024-01-31,11,Chelsea,Home,4,1,W,3,0,vs Chelsea
+216,22,2024-01-31,7,Liverpool,Away,1,4,L,0,0,@ Liverpool
+217,22,2024-02-01,19,AFC Bournemouth,Home,1,1,D,1,0,vs AFC Bournemouth
+217,22,2024-02-01,1,West Ham United,Away,1,1,D,1,0,@ West Ham United
+218,22,2024-02-01,20,Manchester United,Home,3,4,L,0,0,vs Manchester United
+218,22,2024-02-01,14,Wolverhampton Wanderers,Away,4,3,W,3,0,@ Wolverhampton Wanderers
+219,23,2024-02-03,9,Tottenham Hotspur,Home,2,2,D,1,0,vs Tottenham Hotspur
+219,23,2024-02-03,18,Everton,Away,2,2,D,1,0,@ Everton
+220,23,2024-02-03,5,Crystal Palace,Home,4,1,W,3,0,vs Crystal Palace
+220,23,2024-02-03,8,Brighton & Hove Albion,Away,1,4,L,0,0,@ Brighton & Hove Albion
+221,23,2024-02-03,6,Fulham,Home,2,2,D,1,0,vs Fulham
+221,23,2024-02-03,10,Burnley,Away,2,2,D,1,0,@ Burnley
+222,23,2024-02-03,15,Luton Town,Home,4,4,D,1,0,vs Luton Town
+222,23,2024-02-03,12,Newcastle United,Away,4,4,D,1,0,@ Newcastle United
+223,23,2024-02-03,17,Aston Villa,Home,0,5,L,0,0,vs Aston Villa
+223,23,2024-02-03,3,Sheffield United,Away,5,0,W,3,1,@ Sheffield United
+224,23,2024-02-04,14,West Ham United,Home,3,0,W,3,1,vs West Ham United
+224,23,2024-02-04,19,Manchester United,Away,0,3,L,0,0,@ Manchester United
+225,23,2024-02-04,7,Wolverhampton Wanderers,Home,2,4,L,0,0,vs Wolverhampton Wanderers
+225,23,2024-02-04,20,Chelsea,Away,4,2,W,3,0,@ Chelsea
+226,23,2024-02-04,1,Nottingham Forest,Home,1,1,D,1,0,vs Nottingham Forest
+226,23,2024-02-04,16,AFC Bournemouth,Away,1,1,D,1,0,@ AFC Bournemouth
+227,23,2024-02-04,2,Liverpool,Home,3,1,W,3,0,vs Liverpool
+227,23,2024-02-04,11,Arsenal,Away,1,3,L,0,0,@ Arsenal
+228,23,2024-02-05,4,Manchester City,Home,1,3,L,0,0,vs Manchester City
+228,23,2024-02-05,13,Brentford,Away,3,1,W,3,0,@ Brentford
+229,24,2024-02-10,13,Everton,Home,2,0,W,3,1,vs Everton
+229,24,2024-02-10,9,Manchester City,Away,0,2,L,0,0,@ Manchester City
+230,24,2024-02-10,10,AFC Bournemouth,Home,3,1,W,3,0,vs AFC Bournemouth
+230,24,2024-02-10,1,Fulham,Away,1,3,L,0,0,@ Fulham
+231,24,2024-02-10,11,Burnley,Home,3,1,W,3,0,vs Burnley
+231,24,2024-02-10,6,Liverpool,Away,1,3,L,0,0,@ Liverpool
+232,24,2024-02-10,12,Sheffield United,Home,1,3,L,0,0,vs Sheffield United
+232,24,2024-02-10,17,Luton Town,Away,3,1,W,3,0,@ Luton Town
+233,24,2024-02-10,18,Brighton & Hove Albion,Home,2,1,W,3,0,vs Brighton & Hove Albion
+233,24,2024-02-10,5,Tottenham Hotspur,Away,1,2,L,0,0,@ Tottenham Hotspur
+234,24,2024-02-10,20,Brentford,Home,0,2,L,0,0,vs Brentford
+234,24,2024-02-10,4,Wolverhampton Wanderers,Away,2,0,W,3,1,@ Wolverhampton Wanderers
+235,24,2024-02-10,16,Newcastle United,Home,2,3,L,0,0,vs Newcastle United
+235,24,2024-02-10,15,Nottingham Forest,Away,3,2,W,3,0,@ Nottingham Forest
+236,24,2024-02-11,19,Arsenal,Home,0,6,L,0,0,vs Arsenal
+236,24,2024-02-11,2,West Ham United,Away,6,0,W,3,1,@ West Ham United
+237,24,2024-02-11,3,Manchester United,Home,1,2,L,0,0,vs Manchester United
+237,24,2024-02-11,14,Aston Villa,Away,2,1,W,3,0,@ Aston Villa
+238,24,2024-02-12,8,Chelsea,Home,1,3,L,0,0,vs Chelsea
+238,24,2024-02-12,7,Crystal Palace,Away,3,1,W,3,0,@ Crystal Palace
+239,25,2024-02-17,4,Liverpool,Home,1,4,L,0,0,vs Liverpool
+239,25,2024-02-17,11,Brentford,Away,4,1,W,3,0,@ Brentford
+240,25,2024-02-17,6,Arsenal,Home,0,5,L,0,0,vs Arsenal
+240,25,2024-02-17,2,Burnley,Away,5,0,W,3,1,@ Burnley
+241,25,2024-02-17,10,Aston Villa,Home,1,2,L,0,0,vs Aston Villa
+241,25,2024-02-17,3,Fulham,Away,2,1,W,3,0,@ Fulham
+242,25,2024-02-17,15,AFC Bournemouth,Home,2,2,D,1,0,vs AFC Bournemouth
+242,25,2024-02-17,1,Newcastle United,Away,2,2,D,1,0,@ Newcastle United
+243,25,2024-02-17,16,West Ham United,Home,2,0,W,3,1,vs West Ham United
+243,25,2024-02-17,19,Nottingham Forest,Away,0,2,L,0,0,@ Nottingham Forest
+244,25,2024-02-17,18,Wolverhampton Wanderers,Home,1,2,L,0,0,vs Wolverhampton Wanderers
+244,25,2024-02-17,20,Tottenham Hotspur,Away,2,1,W,3,0,@ Tottenham Hotspur
+245,25,2024-02-17,13,Chelsea,Home,1,1,D,1,0,vs Chelsea
+245,25,2024-02-17,7,Manchester City,Away,1,1,D,1,0,@ Manchester City
+246,25,2024-02-18,17,Brighton & Hove Albion,Home,0,5,L,0,0,vs Brighton & Hove Albion
+246,25,2024-02-18,5,Sheffield United,Away,5,0,W,3,1,@ Sheffield United
+247,25,2024-02-18,12,Manchester United,Home,1,2,L,0,0,vs Manchester United
+247,25,2024-02-18,14,Luton Town,Away,2,1,W,3,0,@ Luton Town
+248,25,2024-02-19,9,Crystal Palace,Home,1,1,D,1,0,vs Crystal Palace
+248,25,2024-02-19,8,Everton,Away,1,1,D,1,0,@ Everton
+249,18,2024-02-20,13,Brentford,Home,1,0,W,3,1,vs Brentford
+249,18,2024-02-20,4,Manchester City,Away,0,1,L,0,0,@ Manchester City
+250,26,2024-02-21,11,Luton Town,Home,4,1,W,3,0,vs Luton Town
+250,26,2024-02-21,12,Liverpool,Away,1,4,L,0,0,@ Liverpool
+251,26,2024-02-24,3,Nottingham Forest,Home,4,2,W,3,0,vs Nottingham Forest
+251,26,2024-02-24,16,Aston Villa,Away,2,4,L,0,0,@ Aston Villa
+252,26,2024-02-24,5,Everton,Home,1,1,D,1,0,vs Everton
+252,26,2024-02-24,9,Brighton & Hove Albion,Away,1,1,D,1,0,@ Brighton & Hove Albion
+253,26,2024-02-24,8,Burnley,Home,3,0,W,3,1,vs Burnley
+253,26,2024-02-24,6,Crystal Palace,Away,0,3,L,0,0,@ Crystal Palace
+254,26,2024-02-24,14,Fulham,Home,1,2,L,0,0,vs Fulham
+254,26,2024-02-24,10,Manchester United,Away,2,1,W,3,0,@ Manchester United
+255,26,2024-02-24,1,Manchester City,Home,0,1,L,0,0,vs Manchester City
+255,26,2024-02-24,13,AFC Bournemouth,Away,1,0,W,3,1,@ AFC Bournemouth
+256,26,2024-02-24,2,Newcastle United,Home,4,1,W,3,0,vs Newcastle United
+256,26,2024-02-24,15,Arsenal,Away,1,4,L,0,0,@ Arsenal
+257,26,2024-02-25,20,Sheffield United,Home,1,0,W,3,1,vs Sheffield United
+257,26,2024-02-25,17,Wolverhampton Wanderers,Away,0,1,L,0,0,@ Wolverhampton Wanderers
+258,26,2024-02-26,19,Brentford,Home,4,2,W,3,0,vs Brentford
+258,26,2024-02-26,4,West Ham United,Away,2,4,L,0,0,@ West Ham United
+259,27,2024-03-02,18,Crystal Palace,Home,3,1,W,3,0,vs Crystal Palace
+259,27,2024-03-02,8,Tottenham Hotspur,Away,1,3,L,0,0,@ Tottenham Hotspur
+260,27,2024-03-02,15,Wolverhampton Wanderers,Home,3,0,W,3,1,vs Wolverhampton Wanderers
+260,27,2024-03-02,20,Newcastle United,Away,0,3,L,0,0,@ Newcastle United
+261,27,2024-03-02,16,Liverpool,Home,0,1,L,0,0,vs Liverpool
+261,27,2024-03-02,11,Nottingham Forest,Away,1,0,W,3,1,@ Nottingham Forest
+262,27,2024-03-02,9,West Ham United,Home,1,3,L,0,0,vs West Ham United
+262,27,2024-03-02,19,Everton,Away,3,1,W,3,0,@ Everton
+263,27,2024-03-02,10,Brighton & Hove Albion,Home,3,0,W,3,1,vs Brighton & Hove Albion
+263,27,2024-03-02,5,Fulham,Away,0,3,L,0,0,@ Fulham
+264,27,2024-03-02,4,Chelsea,Home,2,2,D,1,0,vs Chelsea
+264,27,2024-03-02,7,Brentford,Away,2,2,D,1,0,@ Brentford
+265,27,2024-03-02,12,Aston Villa,Home,2,3,L,0,0,vs Aston Villa
+265,27,2024-03-02,3,Luton Town,Away,3,2,W,3,0,@ Luton Town
+266,27,2024-03-03,6,AFC Bournemouth,Home,0,2,L,0,0,vs AFC Bournemouth
+266,27,2024-03-03,1,Burnley,Away,2,0,W,3,1,@ Burnley
+267,27,2024-03-03,13,Manchester United,Home,3,1,W,3,0,vs Manchester United
+267,27,2024-03-03,14,Manchester City,Away,1,3,L,0,0,@ Manchester City
+268,27,2024-03-04,17,Arsenal,Home,0,6,L,0,0,vs Arsenal
+268,27,2024-03-04,2,Sheffield United,Away,6,0,W,3,1,@ Sheffield United
+269,28,2024-03-09,14,Everton,Home,2,0,W,3,1,vs Everton
+269,28,2024-03-09,9,Manchester United,Away,0,2,L,0,0,@ Manchester United
+270,28,2024-03-09,1,Sheffield United,Home,2,2,D,1,0,vs Sheffield United
+270,28,2024-03-09,17,AFC Bournemouth,Away,2,2,D,1,0,@ AFC Bournemouth
+271,28,2024-03-09,8,Luton Town,Home,1,1,D,1,0,vs Luton Town
+271,28,2024-03-09,12,Crystal Palace,Away,1,1,D,1,0,@ Crystal Palace
+272,28,2024-03-09,20,Fulham,Home,2,1,W,3,0,vs Fulham
+272,28,2024-03-09,10,Wolverhampton Wanderers,Away,1,2,L,0,0,@ Wolverhampton Wanderers
+273,28,2024-03-09,2,Brentford,Home,2,1,W,3,0,vs Brentford
+273,28,2024-03-09,4,Arsenal,Away,1,2,L,0,0,@ Arsenal
+274,28,2024-03-10,3,Tottenham Hotspur,Home,0,4,L,0,0,vs Tottenham Hotspur
+274,28,2024-03-10,18,Aston Villa,Away,4,0,W,3,1,@ Aston Villa
+275,28,2024-03-10,5,Nottingham Forest,Home,1,0,W,3,1,vs Nottingham Forest
+275,28,2024-03-10,16,Brighton & Hove Albion,Away,0,1,L,0,0,@ Brighton & Hove Albion
+276,28,2024-03-10,19,Burnley,Home,2,2,D,1,0,vs Burnley
+276,28,2024-03-10,6,West Ham United,Away,2,2,D,1,0,@ West Ham United
+277,28,2024-03-10,11,Manchester City,Home,1,1,D,1,0,vs Manchester City
+277,28,2024-03-10,13,Liverpool,Away,1,1,D,1,0,@ Liverpool
+278,28,2024-03-11,7,Newcastle United,Home,3,2,W,3,0,vs Newcastle United
+278,28,2024-03-11,15,Chelsea,Away,2,3,L,0,0,@ Chelsea
+279,17,2024-03-13,1,Luton Town,Home,4,3,W,3,0,vs Luton Town
+279,17,2024-03-13,12,AFC Bournemouth,Away,3,4,L,0,0,@ AFC Bournemouth
+280,29,2024-03-16,6,Brentford,Home,2,1,W,3,0,vs Brentford
+280,29,2024-03-16,4,Burnley,Away,1,2,L,0,0,@ Burnley
+281,29,2024-03-16,12,Nottingham Forest,Home,1,1,D,1,0,vs Nottingham Forest
+281,29,2024-03-16,16,Luton Town,Away,1,1,D,1,0,@ Luton Town
+282,29,2024-03-16,10,Tottenham Hotspur,Home,3,0,W,3,1,vs Tottenham Hotspur
+282,29,2024-03-16,18,Fulham,Away,0,3,L,0,0,@ Fulham
+283,29,2024-03-17,19,Aston Villa,Home,1,1,D,1,0,vs Aston Villa
+283,29,2024-03-17,3,West Ham United,Away,1,1,D,1,0,@ West Ham United
+284,30,2024-03-30,15,West Ham United,Home,4,3,W,3,0,vs West Ham United
+284,30,2024-03-30,19,Newcastle United,Away,3,4,L,0,0,@ Newcastle United
+285,30,2024-03-30,18,Luton Town,Home,2,1,W,3,0,vs Luton Town
+285,30,2024-03-30,12,Tottenham Hotspur,Away,1,2,L,0,0,@ Tottenham Hotspur
+286,30,2024-03-30,17,Fulham,Home,3,3,D,1,0,vs Fulham
+286,30,2024-03-30,10,Sheffield United,Away,3,3,D,1,0,@ Sheffield United
+287,30,2024-03-30,7,Burnley,Home,2,2,D,1,0,vs Burnley
+287,30,2024-03-30,6,Chelsea,Away,2,2,D,1,0,@ Chelsea
+288,30,2024-03-30,1,Everton,Home,2,1,W,3,0,vs Everton
+288,30,2024-03-30,9,AFC Bournemouth,Away,1,2,L,0,0,@ AFC Bournemouth
+289,30,2024-03-30,16,Crystal Palace,Home,1,1,D,1,0,vs Crystal Palace
+289,30,2024-03-30,8,Nottingham Forest,Away,1,1,D,1,0,@ Nottingham Forest
+290,30,2024-03-30,3,Wolverhampton Wanderers,Home,2,0,W,3,1,vs Wolverhampton Wanderers
+290,30,2024-03-30,20,Aston Villa,Away,0,2,L,0,0,@ Aston Villa
+291,30,2024-03-30,4,Manchester United,Home,1,1,D,1,0,vs Manchester United
+291,30,2024-03-30,14,Brentford,Away,1,1,D,1,0,@ Brentford
+292,30,2024-03-31,11,Brighton & Hove Albion,Home,2,1,W,3,0,vs Brighton & Hove Albion
+292,30,2024-03-31,5,Liverpool,Away,1,2,L,0,0,@ Liverpool
+293,30,2024-03-31,13,Arsenal,Home,0,0,D,1,1,vs Arsenal
+293,30,2024-03-31,2,Manchester City,Away,0,0,D,1,1,@ Manchester City
+294,31,2024-04-02,15,Everton,Home,1,1,D,1,0,vs Everton
+294,31,2024-04-02,9,Newcastle United,Away,1,1,D,1,0,@ Newcastle United
+295,31,2024-04-02,16,Fulham,Home,3,1,W,3,0,vs Fulham
+295,31,2024-04-02,10,Nottingham Forest,Away,1,3,L,0,0,@ Nottingham Forest
+296,31,2024-04-02,6,Wolverhampton Wanderers,Home,1,1,D,1,0,vs Wolverhampton Wanderers
+296,31,2024-04-02,20,Burnley,Away,1,1,D,1,0,@ Burnley
+297,31,2024-04-02,1,Crystal Palace,Home,1,0,W,3,1,vs Crystal Palace
+297,31,2024-04-02,8,AFC Bournemouth,Away,0,1,L,0,0,@ AFC Bournemouth
+298,31,2024-04-02,19,Tottenham Hotspur,Home,1,1,D,1,0,vs Tottenham Hotspur
+298,31,2024-04-02,18,West Ham United,Away,1,1,D,1,0,@ West Ham United
+299,31,2024-04-03,2,Luton Town,Home,2,0,W,3,1,vs Luton Town
+299,31,2024-04-03,12,Arsenal,Away,0,2,L,0,0,@ Arsenal
+300,31,2024-04-03,4,Brighton & Hove Albion,Home,0,0,D,1,1,vs Brighton & Hove Albion
+300,31,2024-04-03,5,Brentford,Away,0,0,D,1,1,@ Brentford
+301,31,2024-04-03,13,Aston Villa,Home,4,1,W,3,0,vs Aston Villa
+301,31,2024-04-03,3,Manchester City,Away,1,4,L,0,0,@ Manchester City
+302,31,2024-04-04,11,Sheffield United,Home,3,1,W,3,0,vs Sheffield United
+302,31,2024-04-04,17,Liverpool,Away,1,3,L,0,0,@ Liverpool
+303,31,2024-04-04,7,Manchester United,Home,4,3,W,3,0,vs Manchester United
+303,31,2024-04-04,14,Chelsea,Away,3,4,L,0,0,@ Chelsea
+304,32,2024-04-06,8,Manchester City,Home,2,4,L,0,0,vs Manchester City
+304,32,2024-04-06,13,Crystal Palace,Away,4,2,W,3,0,@ Crystal Palace
+305,32,2024-04-06,12,AFC Bournemouth,Home,2,1,W,3,0,vs AFC Bournemouth
+305,32,2024-04-06,1,Luton Town,Away,1,2,L,0,0,@ Luton Town
+306,32,2024-04-06,10,Newcastle United,Home,0,1,L,0,0,vs Newcastle United
+306,32,2024-04-06,15,Fulham,Away,1,0,W,3,1,@ Fulham
+307,32,2024-04-06,20,West Ham United,Home,1,2,L,0,0,vs West Ham United
+307,32,2024-04-06,19,Wolverhampton Wanderers,Away,2,1,W,3,0,@ Wolverhampton Wanderers
+308,32,2024-04-06,3,Brentford,Home,3,3,D,1,0,vs Brentford
+308,32,2024-04-06,4,Aston Villa,Away,3,3,D,1,0,@ Aston Villa
+309,32,2024-04-06,9,Burnley,Home,1,0,W,3,1,vs Burnley
+309,32,2024-04-06,6,Everton,Away,0,1,L,0,0,@ Everton
+310,32,2024-04-06,5,Arsenal,Home,0,3,L,0,0,vs Arsenal
+310,32,2024-04-06,2,Brighton & Hove Albion,Away,3,0,W,3,1,@ Brighton & Hove Albion
+311,32,2024-04-07,14,Liverpool,Home,2,2,D,1,0,vs Liverpool
+311,32,2024-04-07,11,Manchester United,Away,2,2,D,1,0,@ Manchester United
+312,32,2024-04-07,17,Chelsea,Home,2,2,D,1,0,vs Chelsea
+312,32,2024-04-07,7,Sheffield United,Away,2,2,D,1,0,@ Sheffield United
+313,32,2024-04-07,18,Nottingham Forest,Home,3,1,W,3,0,vs Nottingham Forest
+313,32,2024-04-07,16,Tottenham Hotspur,Away,1,3,L,0,0,@ Tottenham Hotspur
+314,33,2024-04-13,15,Tottenham Hotspur,Home,4,0,W,3,1,vs Tottenham Hotspur
+314,33,2024-04-13,18,Newcastle United,Away,0,4,L,0,0,@ Newcastle United
+315,33,2024-04-13,4,Sheffield United,Home,2,0,W,3,1,vs Sheffield United
+315,33,2024-04-13,17,Brentford,Away,0,2,L,0,0,@ Brentford
+316,33,2024-04-13,6,Brighton & Hove Albion,Home,1,1,D,1,0,vs Brighton & Hove Albion
+316,33,2024-04-13,5,Burnley,Away,1,1,D,1,0,@ Burnley
+317,33,2024-04-13,13,Luton Town,Home,5,1,W,3,0,vs Luton Town
+317,33,2024-04-13,12,Manchester City,Away,1,5,L,0,0,@ Manchester City
+318,33,2024-04-13,16,Wolverhampton Wanderers,Home,2,2,D,1,0,vs Wolverhampton Wanderers
+318,33,2024-04-13,20,Nottingham Forest,Away,2,2,D,1,0,@ Nottingham Forest
+319,33,2024-04-13,1,Manchester United,Home,2,2,D,1,0,vs Manchester United
+319,33,2024-04-13,14,AFC Bournemouth,Away,2,2,D,1,0,@ AFC Bournemouth
+320,33,2024-04-14,11,Crystal Palace,Home,0,1,L,0,0,vs Crystal Palace
+320,33,2024-04-14,8,Liverpool,Away,1,0,W,3,1,@ Liverpool
+321,33,2024-04-14,19,Fulham,Home,0,2,L,0,0,vs Fulham
+321,33,2024-04-14,10,West Ham United,Away,2,0,W,3,1,@ West Ham United
+322,33,2024-04-14,2,Aston Villa,Home,0,2,L,0,0,vs Aston Villa
+322,33,2024-04-14,3,Arsenal,Away,2,0,W,3,1,@ Arsenal
+323,33,2024-04-15,7,Everton,Home,6,0,W,3,1,vs Everton
+323,33,2024-04-15,9,Chelsea,Away,0,6,L,0,0,@ Chelsea
+324,34,2024-04-20,12,Brentford,Home,1,5,L,0,0,vs Brentford
+324,34,2024-04-20,4,Luton Town,Away,5,1,W,3,0,@ Luton Town
+325,34,2024-04-20,17,Burnley,Home,1,4,L,0,0,vs Burnley
+325,34,2024-04-20,6,Sheffield United,Away,4,1,W,3,0,@ Sheffield United
+326,34,2024-04-20,20,Arsenal,Home,0,2,L,0,0,vs Arsenal
+326,34,2024-04-20,2,Wolverhampton Wanderers,Away,2,0,W,3,1,@ Wolverhampton Wanderers
+327,34,2024-04-21,9,Nottingham Forest,Home,2,0,W,3,1,vs Nottingham Forest
+327,34,2024-04-21,16,Everton,Away,0,2,L,0,0,@ Everton
+328,34,2024-04-21,3,AFC Bournemouth,Home,3,1,W,3,0,vs AFC Bournemouth
+328,34,2024-04-21,1,Aston Villa,Away,1,3,L,0,0,@ Aston Villa
+329,34,2024-04-21,8,West Ham United,Home,5,2,W,3,0,vs West Ham United
+329,34,2024-04-21,19,Crystal Palace,Away,2,5,L,0,0,@ Crystal Palace
+330,34,2024-04-21,10,Liverpool,Home,1,3,L,0,0,vs Liverpool
+330,34,2024-04-21,11,Fulham,Away,3,1,W,3,0,@ Fulham
+331,29,2024-04-23,2,Chelsea,Home,5,0,W,3,1,vs Chelsea
+331,29,2024-04-23,7,Arsenal,Away,0,5,L,0,0,@ Arsenal
+332,29,2024-04-24,20,AFC Bournemouth,Home,0,1,L,0,0,vs AFC Bournemouth
+332,29,2024-04-24,1,Wolverhampton Wanderers,Away,1,0,W,3,1,@ Wolverhampton Wanderers
+333,29,2024-04-24,8,Newcastle United,Home,2,0,W,3,1,vs Newcastle United
+333,29,2024-04-24,15,Crystal Palace,Away,0,2,L,0,0,@ Crystal Palace
+334,29,2024-04-24,9,Liverpool,Home,2,0,W,3,1,vs Liverpool
+334,29,2024-04-24,11,Everton,Away,0,2,L,0,0,@ Everton
+335,29,2024-04-24,14,Sheffield United,Home,4,2,W,3,0,vs Sheffield United
+335,29,2024-04-24,17,Manchester United,Away,2,4,L,0,0,@ Manchester United
+336,29,2024-04-25,5,Manchester City,Home,0,4,L,0,0,vs Manchester City
+336,29,2024-04-25,13,Brighton & Hove Albion,Away,4,0,W,3,1,@ Brighton & Hove Albion
+337,35,2024-04-27,19,Liverpool,Home,2,2,D,1,0,vs Liverpool
+337,35,2024-04-27,11,West Ham United,Away,2,2,D,1,0,@ West Ham United
+338,35,2024-04-27,10,Crystal Palace,Home,1,1,D,1,0,vs Crystal Palace
+338,35,2024-04-27,8,Fulham,Away,1,1,D,1,0,@ Fulham
+339,35,2024-04-27,14,Burnley,Home,1,1,D,1,0,vs Burnley
+339,35,2024-04-27,6,Manchester United,Away,1,1,D,1,0,@ Manchester United
+340,35,2024-04-27,15,Sheffield United,Home,5,1,W,3,0,vs Sheffield United
+340,35,2024-04-27,17,Newcastle United,Away,1,5,L,0,0,@ Newcastle United
+341,35,2024-04-27,20,Luton Town,Home,2,1,W,3,0,vs Luton Town
+341,35,2024-04-27,12,Wolverhampton Wanderers,Away,1,2,L,0,0,@ Wolverhampton Wanderers
+342,35,2024-04-27,9,Brentford,Home,1,0,W,3,1,vs Brentford
+342,35,2024-04-27,4,Everton,Away,0,1,L,0,0,@ Everton
+343,35,2024-04-27,3,Chelsea,Home,2,2,D,1,0,vs Chelsea
+343,35,2024-04-27,7,Aston Villa,Away,2,2,D,1,0,@ Aston Villa
+344,35,2024-04-28,1,Brighton & Hove Albion,Home,3,0,W,3,1,vs Brighton & Hove Albion
+344,35,2024-04-28,5,AFC Bournemouth,Away,0,3,L,0,0,@ AFC Bournemouth
+345,35,2024-04-28,18,Arsenal,Home,2,3,L,0,0,vs Arsenal
+345,35,2024-04-28,2,Tottenham Hotspur,Away,3,2,W,3,0,@ Tottenham Hotspur
+346,35,2024-04-28,16,Manchester City,Home,0,2,L,0,0,vs Manchester City
+346,35,2024-04-28,13,Nottingham Forest,Away,2,0,W,3,1,@ Nottingham Forest
+347,26,2024-05-02,7,Tottenham Hotspur,Home,2,0,W,3,1,vs Tottenham Hotspur
+347,26,2024-05-02,18,Chelsea,Away,0,2,L,0,0,@ Chelsea
+348,36,2024-05-03,12,Everton,Home,1,1,D,1,0,vs Everton
+348,36,2024-05-03,9,Luton Town,Away,1,1,D,1,0,@ Luton Town
+349,36,2024-05-04,2,AFC Bournemouth,Home,3,0,W,3,1,vs AFC Bournemouth
+349,36,2024-05-04,1,Arsenal,Away,0,3,L,0,0,@ Arsenal
+350,36,2024-05-04,4,Fulham,Home,0,0,D,1,1,vs Fulham
+350,36,2024-05-04,10,Brentford,Away,0,0,D,1,1,@ Brentford
+351,36,2024-05-04,6,Newcastle United,Home,1,4,L,0,0,vs Newcastle United
+351,36,2024-05-04,15,Burnley,Away,4,1,W,3,0,@ Burnley
+352,36,2024-05-04,17,Nottingham Forest,Home,1,3,L,0,0,vs Nottingham Forest
+352,36,2024-05-04,16,Sheffield United,Away,3,1,W,3,0,@ Sheffield United
+353,36,2024-05-04,13,Wolverhampton Wanderers,Home,5,1,W,3,0,vs Wolverhampton Wanderers
+353,36,2024-05-04,20,Manchester City,Away,1,5,L,0,0,@ Manchester City
+354,36,2024-05-05,5,Aston Villa,Home,1,0,W,3,1,vs Aston Villa
+354,36,2024-05-05,3,Brighton & Hove Albion,Away,0,1,L,0,0,@ Brighton & Hove Albion
+355,36,2024-05-05,7,West Ham United,Home,5,0,W,3,1,vs West Ham United
+355,36,2024-05-05,19,Chelsea,Away,0,5,L,0,0,@ Chelsea
+356,36,2024-05-05,11,Tottenham Hotspur,Home,4,2,W,3,0,vs Tottenham Hotspur
+356,36,2024-05-05,18,Liverpool,Away,2,4,L,0,0,@ Liverpool
+357,36,2024-05-06,8,Manchester United,Home,4,0,W,3,1,vs Manchester United
+357,36,2024-05-06,14,Crystal Palace,Away,0,4,L,0,0,@ Crystal Palace
+358,37,2024-05-11,10,Manchester City,Home,0,4,L,0,0,vs Manchester City
+358,37,2024-05-11,13,Fulham,Away,4,0,W,3,1,@ Fulham
+359,37,2024-05-11,19,Luton Town,Home,3,1,W,3,0,vs Luton Town
+359,37,2024-05-11,12,West Ham United,Away,1,3,L,0,0,@ West Ham United
+360,37,2024-05-11,18,Burnley,Home,2,1,W,3,0,vs Burnley
+360,37,2024-05-11,6,Tottenham Hotspur,Away,1,2,L,0,0,@ Tottenham Hotspur
+361,37,2024-05-11,20,Crystal Palace,Home,1,3,L,0,0,vs Crystal Palace
+361,37,2024-05-11,8,Wolverhampton Wanderers,Away,3,1,W,3,0,@ Wolverhampton Wanderers
+362,37,2024-05-11,9,Sheffield United,Home,1,0,W,3,1,vs Sheffield United
+362,37,2024-05-11,17,Everton,Away,0,1,L,0,0,@ Everton
+363,37,2024-05-11,1,Brentford,Home,1,2,L,0,0,vs Brentford
+363,37,2024-05-11,4,AFC Bournemouth,Away,2,1,W,3,0,@ AFC Bournemouth
+364,37,2024-05-11,15,Brighton & Hove Albion,Home,1,1,D,1,0,vs Brighton & Hove Albion
+364,37,2024-05-11,5,Newcastle United,Away,1,1,D,1,0,@ Newcastle United
+365,37,2024-05-11,16,Chelsea,Home,2,3,L,0,0,vs Chelsea
+365,37,2024-05-11,7,Nottingham Forest,Away,3,2,W,3,0,@ Nottingham Forest
+366,37,2024-05-12,14,Arsenal,Home,0,1,L,0,0,vs Arsenal
+366,37,2024-05-12,2,Manchester United,Away,1,0,W,3,1,@ Manchester United
+367,37,2024-05-13,3,Liverpool,Home,3,3,D,1,0,vs Liverpool
+367,37,2024-05-13,11,Aston Villa,Away,3,3,D,1,0,@ Aston Villa
+368,34,2024-05-14,18,Manchester City,Home,0,2,L,0,0,vs Manchester City
+368,34,2024-05-14,13,Tottenham Hotspur,Away,2,0,W,3,1,@ Tottenham Hotspur
+369,34,2024-05-15,5,Chelsea,Home,1,2,L,0,0,vs Chelsea
+369,34,2024-05-15,7,Brighton & Hove Albion,Away,2,1,W,3,0,@ Brighton & Hove Albion
+370,34,2024-05-15,14,Newcastle United,Home,3,2,W,3,0,vs Newcastle United
+370,34,2024-05-15,15,Manchester United,Away,2,3,L,0,0,@ Manchester United
+371,38,2024-05-19,8,Aston Villa,Home,5,0,W,3,1,vs Aston Villa
+371,38,2024-05-19,3,Crystal Palace,Away,0,5,L,0,0,@ Crystal Palace
+372,38,2024-05-19,12,Fulham,Home,2,4,L,0,0,vs Fulham
+372,38,2024-05-19,10,Luton Town,Away,4,2,W,3,0,@ Luton Town
+373,38,2024-05-19,11,Wolverhampton Wanderers,Home,2,0,W,3,1,vs Wolverhampton Wanderers
+373,38,2024-05-19,20,Liverpool,Away,0,2,L,0,0,@ Liverpool
+374,38,2024-05-19,7,AFC Bournemouth,Home,2,1,W,3,0,vs AFC Bournemouth
+374,38,2024-05-19,1,Chelsea,Away,1,2,L,0,0,@ Chelsea
+375,38,2024-05-19,13,West Ham United,Home,3,1,W,3,0,vs West Ham United
+375,38,2024-05-19,19,Manchester City,Away,1,3,L,0,0,@ Manchester City
+376,38,2024-05-19,5,Manchester United,Home,0,2,L,0,0,vs Manchester United
+376,38,2024-05-19,14,Brighton & Hove Albion,Away,2,0,W,3,1,@ Brighton & Hove Albion
+377,38,2024-05-19,4,Newcastle United,Home,2,4,L,0,0,vs Newcastle United
+377,38,2024-05-19,15,Brentford,Away,4,2,W,3,0,@ Brentford
+378,38,2024-05-19,2,Everton,Home,2,1,W,3,0,vs Everton
+378,38,2024-05-19,9,Arsenal,Away,1,2,L,0,0,@ Arsenal
+379,38,2024-05-19,6,Nottingham Forest,Home,1,2,L,0,0,vs Nottingham Forest
+379,38,2024-05-19,16,Burnley,Away,2,1,W,3,0,@ Burnley
+380,38,2024-05-19,17,Tottenham Hotspur,Home,0,3,L,0,0,vs Tottenham Hotspur
+380,38,2024-05-19,18,Sheffield United,Away,3,0,W,3,1,@ Sheffield United

@@ -1,0 +1,555 @@
+PlayerKey,Role,RoleOrder,RolePositionGroup,RoleScore
+1,Defensive Defender,1,Defender,41.1
+6,Defensive Defender,1,Defender,48.2
+9,Defensive Defender,1,Defender,60.9
+10,Defensive Defender,1,Defender,70.6
+12,Defensive Defender,1,Defender,40.7
+13,Defensive Defender,1,Defender,42.1
+17,Defensive Defender,1,Defender,39.6
+22,Defensive Defender,1,Defender,49.1
+25,Defensive Defender,1,Defender,34.9
+30,Defensive Defender,1,Defender,40.2
+31,Defensive Defender,1,Defender,31.5
+32,Defensive Defender,1,Defender,32.1
+35,Defensive Defender,1,Defender,45.8
+38,Defensive Defender,1,Defender,35.3
+41,Defensive Defender,1,Defender,19.0
+42,Defensive Defender,1,Defender,41.2
+45,Defensive Defender,1,Defender,31.0
+47,Defensive Defender,1,Defender,51.8
+51,Defensive Defender,1,Defender,74.8
+55,Defensive Defender,1,Defender,51.8
+56,Defensive Defender,1,Defender,48.7
+60,Defensive Defender,1,Defender,58.1
+62,Defensive Defender,1,Defender,44.5
+72,Defensive Defender,1,Defender,49.4
+73,Defensive Defender,1,Defender,54.6
+76,Defensive Defender,1,Defender,68.4
+78,Defensive Defender,1,Defender,42.4
+80,Defensive Defender,1,Defender,33.1
+82,Defensive Defender,1,Defender,38.5
+85,Defensive Defender,1,Defender,29.4
+86,Defensive Defender,1,Defender,50.0
+98,Defensive Defender,1,Defender,21.8
+101,Defensive Defender,1,Defender,37.4
+107,Defensive Defender,1,Defender,67.5
+108,Defensive Defender,1,Defender,29.9
+109,Defensive Defender,1,Defender,57.3
+116,Defensive Defender,1,Defender,45.2
+120,Defensive Defender,1,Defender,63.2
+127,Defensive Defender,1,Defender,60.8
+128,Defensive Defender,1,Defender,50.7
+130,Defensive Defender,1,Defender,56.2
+132,Defensive Defender,1,Defender,34.5
+135,Defensive Defender,1,Defender,38.7
+139,Defensive Defender,1,Defender,47.5
+147,Defensive Defender,1,Defender,85.2
+148,Defensive Defender,1,Defender,59.6
+150,Defensive Defender,1,Defender,54.7
+151,Defensive Defender,1,Defender,55.1
+154,Defensive Defender,1,Defender,64.5
+157,Defensive Defender,1,Defender,51.0
+166,Defensive Defender,1,Defender,30.0
+168,Defensive Defender,1,Defender,48.9
+172,Defensive Defender,1,Defender,41.3
+180,Defensive Defender,1,Defender,61.0
+182,Defensive Defender,1,Defender,51.3
+186,Defensive Defender,1,Defender,46.6
+187,Defensive Defender,1,Defender,55.4
+190,Defensive Defender,1,Defender,38.4
+191,Defensive Defender,1,Defender,75.6
+196,Defensive Defender,1,Defender,66.2
+197,Defensive Defender,1,Defender,43.0
+202,Defensive Defender,1,Defender,67.2
+205,Defensive Defender,1,Defender,61.0
+213,Defensive Defender,1,Defender,43.0
+217,Defensive Defender,1,Defender,28.8
+218,Defensive Defender,1,Defender,41.8
+220,Defensive Defender,1,Defender,21.7
+223,Defensive Defender,1,Defender,37.0
+224,Defensive Defender,1,Defender,66.4
+231,Defensive Defender,1,Defender,57.4
+232,Defensive Defender,1,Defender,79.0
+233,Defensive Defender,1,Defender,76.6
+237,Defensive Defender,1,Defender,62.1
+241,Defensive Defender,1,Defender,43.7
+246,Defensive Defender,1,Defender,58.3
+249,Defensive Defender,1,Defender,55.0
+253,Defensive Defender,1,Defender,29.0
+260,Defensive Defender,1,Defender,49.9
+265,Defensive Defender,1,Defender,41.6
+270,Defensive Defender,1,Defender,57.7
+271,Defensive Defender,1,Defender,69.0
+272,Defensive Defender,1,Defender,61.0
+274,Defensive Defender,1,Defender,50.4
+278,Defensive Defender,1,Defender,90.5
+280,Defensive Defender,1,Defender,65.1
+281,Defensive Defender,1,Defender,70.9
+283,Defensive Defender,1,Defender,4.5
+287,Defensive Defender,1,Defender,65.1
+289,Defensive Defender,1,Defender,43.8
+298,Defensive Defender,1,Defender,66.5
+300,Defensive Defender,1,Defender,42.5
+301,Defensive Defender,1,Defender,83.1
+305,Defensive Defender,1,Defender,55.9
+307,Defensive Defender,1,Defender,61.8
+314,Defensive Defender,1,Defender,62.8
+317,Defensive Defender,1,Defender,64.2
+318,Defensive Defender,1,Defender,61.4
+322,Defensive Defender,1,Defender,45.0
+324,Defensive Defender,1,Defender,54.6
+325,Defensive Defender,1,Defender,62.7
+332,Defensive Defender,1,Defender,42.8
+333,Defensive Defender,1,Defender,46.6
+334,Defensive Defender,1,Defender,43.6
+337,Defensive Defender,1,Defender,34.7
+339,Defensive Defender,1,Defender,37.0
+1,Ball Playing Defender,2,Defender,11.2
+6,Ball Playing Defender,2,Defender,56.5
+9,Ball Playing Defender,2,Defender,43.6
+10,Ball Playing Defender,2,Defender,59.4
+12,Ball Playing Defender,2,Defender,27.4
+13,Ball Playing Defender,2,Defender,14.3
+17,Ball Playing Defender,2,Defender,55.5
+22,Ball Playing Defender,2,Defender,66.9
+25,Ball Playing Defender,2,Defender,64.3
+30,Ball Playing Defender,2,Defender,85.7
+31,Ball Playing Defender,2,Defender,48.9
+32,Ball Playing Defender,2,Defender,78.3
+35,Ball Playing Defender,2,Defender,74.4
+38,Ball Playing Defender,2,Defender,69.5
+41,Ball Playing Defender,2,Defender,27.3
+42,Ball Playing Defender,2,Defender,39.0
+45,Ball Playing Defender,2,Defender,76.7
+47,Ball Playing Defender,2,Defender,49.3
+51,Ball Playing Defender,2,Defender,63.0
+55,Ball Playing Defender,2,Defender,24.2
+56,Ball Playing Defender,2,Defender,6.0
+60,Ball Playing Defender,2,Defender,50.6
+62,Ball Playing Defender,2,Defender,23.2
+72,Ball Playing Defender,2,Defender,71.3
+73,Ball Playing Defender,2,Defender,91.9
+76,Ball Playing Defender,2,Defender,55.5
+78,Ball Playing Defender,2,Defender,93.0
+80,Ball Playing Defender,2,Defender,63.1
+82,Ball Playing Defender,2,Defender,52.4
+85,Ball Playing Defender,2,Defender,38.3
+86,Ball Playing Defender,2,Defender,59.0
+98,Ball Playing Defender,2,Defender,23.3
+101,Ball Playing Defender,2,Defender,61.1
+107,Ball Playing Defender,2,Defender,53.7
+108,Ball Playing Defender,2,Defender,71.7
+109,Ball Playing Defender,2,Defender,36.4
+116,Ball Playing Defender,2,Defender,94.6
+120,Ball Playing Defender,2,Defender,39.6
+127,Ball Playing Defender,2,Defender,61.2
+128,Ball Playing Defender,2,Defender,21.5
+130,Ball Playing Defender,2,Defender,76.0
+132,Ball Playing Defender,2,Defender,48.9
+135,Ball Playing Defender,2,Defender,11.7
+139,Ball Playing Defender,2,Defender,19.5
+147,Ball Playing Defender,2,Defender,58.1
+148,Ball Playing Defender,2,Defender,44.6
+150,Ball Playing Defender,2,Defender,37.4
+151,Ball Playing Defender,2,Defender,30.5
+154,Ball Playing Defender,2,Defender,49.0
+157,Ball Playing Defender,2,Defender,71.1
+166,Ball Playing Defender,2,Defender,49.3
+168,Ball Playing Defender,2,Defender,78.0
+172,Ball Playing Defender,2,Defender,75.5
+180,Ball Playing Defender,2,Defender,75.8
+182,Ball Playing Defender,2,Defender,72.7
+186,Ball Playing Defender,2,Defender,69.0
+187,Ball Playing Defender,2,Defender,92.6
+190,Ball Playing Defender,2,Defender,30.1
+191,Ball Playing Defender,2,Defender,28.9
+196,Ball Playing Defender,2,Defender,26.4
+197,Ball Playing Defender,2,Defender,9.8
+202,Ball Playing Defender,2,Defender,30.1
+205,Ball Playing Defender,2,Defender,40.0
+213,Ball Playing Defender,2,Defender,75.0
+217,Ball Playing Defender,2,Defender,82.6
+218,Ball Playing Defender,2,Defender,92.4
+220,Ball Playing Defender,2,Defender,53.5
+223,Ball Playing Defender,2,Defender,91.4
+224,Ball Playing Defender,2,Defender,26.2
+231,Ball Playing Defender,2,Defender,59.8
+232,Ball Playing Defender,2,Defender,72.1
+233,Ball Playing Defender,2,Defender,44.5
+237,Ball Playing Defender,2,Defender,66.2
+241,Ball Playing Defender,2,Defender,70.7
+246,Ball Playing Defender,2,Defender,26.4
+249,Ball Playing Defender,2,Defender,74.5
+253,Ball Playing Defender,2,Defender,64.6
+260,Ball Playing Defender,2,Defender,41.7
+265,Ball Playing Defender,2,Defender,10.1
+270,Ball Playing Defender,2,Defender,49.6
+271,Ball Playing Defender,2,Defender,49.4
+272,Ball Playing Defender,2,Defender,9.0
+274,Ball Playing Defender,2,Defender,32.6
+278,Ball Playing Defender,2,Defender,29.2
+280,Ball Playing Defender,2,Defender,18.1
+281,Ball Playing Defender,2,Defender,25.2
+283,Ball Playing Defender,2,Defender,26.2
+287,Ball Playing Defender,2,Defender,32.7
+289,Ball Playing Defender,2,Defender,8.8
+298,Ball Playing Defender,2,Defender,80.6
+300,Ball Playing Defender,2,Defender,37.4
+301,Ball Playing Defender,2,Defender,73.1
+305,Ball Playing Defender,2,Defender,79.2
+307,Ball Playing Defender,2,Defender,53.9
+314,Ball Playing Defender,2,Defender,35.8
+317,Ball Playing Defender,2,Defender,33.5
+318,Ball Playing Defender,2,Defender,48.6
+322,Ball Playing Defender,2,Defender,61.2
+324,Ball Playing Defender,2,Defender,10.7
+325,Ball Playing Defender,2,Defender,76.4
+332,Ball Playing Defender,2,Defender,59.9
+333,Ball Playing Defender,2,Defender,74.0
+334,Ball Playing Defender,2,Defender,33.8
+337,Ball Playing Defender,2,Defender,42.6
+339,Ball Playing Defender,2,Defender,38.6
+2,Ball Winning Midfielder,3,Midfielder,57.7
+7,Ball Winning Midfielder,3,Midfielder,13.8
+8,Ball Winning Midfielder,3,Midfielder,82.3
+15,Ball Winning Midfielder,3,Midfielder,63.3
+16,Ball Winning Midfielder,3,Midfielder,85.8
+20,Ball Winning Midfielder,3,Midfielder,58.1
+26,Ball Winning Midfielder,3,Midfielder,65.1
+27,Ball Winning Midfielder,3,Midfielder,19.0
+29,Ball Winning Midfielder,3,Midfielder,16.1
+33,Ball Winning Midfielder,3,Midfielder,62.5
+36,Ball Winning Midfielder,3,Midfielder,38.0
+39,Ball Winning Midfielder,3,Midfielder,34.1
+40,Ball Winning Midfielder,3,Midfielder,5.4
+46,Ball Winning Midfielder,3,Midfielder,41.4
+50,Ball Winning Midfielder,3,Midfielder,95.3
+52,Ball Winning Midfielder,3,Midfielder,83.5
+58,Ball Winning Midfielder,3,Midfielder,53.8
+63,Ball Winning Midfielder,3,Midfielder,54.8
+67,Ball Winning Midfielder,3,Midfielder,37.6
+68,Ball Winning Midfielder,3,Midfielder,79.7
+79,Ball Winning Midfielder,3,Midfielder,32.6
+87,Ball Winning Midfielder,3,Midfielder,14.5
+89,Ball Winning Midfielder,3,Midfielder,31.7
+91,Ball Winning Midfielder,3,Midfielder,72.4
+92,Ball Winning Midfielder,3,Midfielder,62.9
+97,Ball Winning Midfielder,3,Midfielder,58.4
+99,Ball Winning Midfielder,3,Midfielder,7.5
+104,Ball Winning Midfielder,3,Midfielder,69.4
+106,Ball Winning Midfielder,3,Midfielder,31.2
+110,Ball Winning Midfielder,3,Midfielder,71.0
+123,Ball Winning Midfielder,3,Midfielder,21.3
+125,Ball Winning Midfielder,3,Midfielder,60.0
+136,Ball Winning Midfielder,3,Midfielder,67.9
+138,Ball Winning Midfielder,3,Midfielder,75.3
+143,Ball Winning Midfielder,3,Midfielder,32.3
+144,Ball Winning Midfielder,3,Midfielder,92.3
+145,Ball Winning Midfielder,3,Midfielder,25.1
+146,Ball Winning Midfielder,3,Midfielder,69.0
+153,Ball Winning Midfielder,3,Midfielder,4.7
+158,Ball Winning Midfielder,3,Midfielder,48.4
+161,Ball Winning Midfielder,3,Midfielder,89.6
+164,Ball Winning Midfielder,3,Midfielder,76.7
+167,Ball Winning Midfielder,3,Midfielder,52.7
+170,Ball Winning Midfielder,3,Midfielder,83.2
+175,Ball Winning Midfielder,3,Midfielder,44.8
+178,Ball Winning Midfielder,3,Midfielder,47.1
+179,Ball Winning Midfielder,3,Midfielder,44.1
+185,Ball Winning Midfielder,3,Midfielder,60.4
+188,Ball Winning Midfielder,3,Midfielder,74.9
+192,Ball Winning Midfielder,3,Midfielder,17.0
+194,Ball Winning Midfielder,3,Midfielder,19.9
+198,Ball Winning Midfielder,3,Midfielder,30.6
+199,Ball Winning Midfielder,3,Midfielder,37.6
+201,Ball Winning Midfielder,3,Midfielder,20.3
+203,Ball Winning Midfielder,3,Midfielder,52.0
+204,Ball Winning Midfielder,3,Midfielder,22.0
+208,Ball Winning Midfielder,3,Midfielder,16.8
+214,Ball Winning Midfielder,3,Midfielder,3.2
+219,Ball Winning Midfielder,3,Midfielder,51.8
+222,Ball Winning Midfielder,3,Midfielder,67.7
+228,Ball Winning Midfielder,3,Midfielder,44.3
+229,Ball Winning Midfielder,3,Midfielder,60.9
+230,Ball Winning Midfielder,3,Midfielder,45.7
+234,Ball Winning Midfielder,3,Midfielder,57.3
+239,Ball Winning Midfielder,3,Midfielder,43.0
+240,Ball Winning Midfielder,3,Midfielder,58.4
+244,Ball Winning Midfielder,3,Midfielder,72.8
+247,Ball Winning Midfielder,3,Midfielder,60.4
+252,Ball Winning Midfielder,3,Midfielder,73.8
+258,Ball Winning Midfielder,3,Midfielder,26.3
+264,Ball Winning Midfielder,3,Midfielder,57.2
+269,Ball Winning Midfielder,3,Midfielder,24.2
+273,Ball Winning Midfielder,3,Midfielder,77.8
+275,Ball Winning Midfielder,3,Midfielder,42.5
+276,Ball Winning Midfielder,3,Midfielder,56.8
+279,Ball Winning Midfielder,3,Midfielder,61.5
+286,Ball Winning Midfielder,3,Midfielder,29.4
+288,Ball Winning Midfielder,3,Midfielder,21.5
+292,Ball Winning Midfielder,3,Midfielder,74.2
+294,Ball Winning Midfielder,3,Midfielder,67.9
+304,Ball Winning Midfielder,3,Midfielder,13.4
+306,Ball Winning Midfielder,3,Midfielder,66.7
+308,Ball Winning Midfielder,3,Midfielder,81.4
+310,Ball Winning Midfielder,3,Midfielder,77.6
+311,Ball Winning Midfielder,3,Midfielder,84.1
+313,Ball Winning Midfielder,3,Midfielder,78.0
+315,Ball Winning Midfielder,3,Midfielder,36.0
+323,Ball Winning Midfielder,3,Midfielder,50.5
+327,Ball Winning Midfielder,3,Midfielder,28.7
+328,Ball Winning Midfielder,3,Midfielder,64.3
+330,Ball Winning Midfielder,3,Midfielder,76.9
+335,Ball Winning Midfielder,3,Midfielder,19.2
+338,Ball Winning Midfielder,3,Midfielder,59.7
+2,Creative Midfielder,4,Midfielder,58.0
+7,Creative Midfielder,4,Midfielder,33.4
+8,Creative Midfielder,4,Midfielder,52.4
+15,Creative Midfielder,4,Midfielder,52.4
+16,Creative Midfielder,4,Midfielder,71.4
+20,Creative Midfielder,4,Midfielder,64.5
+26,Creative Midfielder,4,Midfielder,62.0
+27,Creative Midfielder,4,Midfielder,54.9
+29,Creative Midfielder,4,Midfielder,85.4
+33,Creative Midfielder,4,Midfielder,51.9
+36,Creative Midfielder,4,Midfielder,64.8
+39,Creative Midfielder,4,Midfielder,60.0
+40,Creative Midfielder,4,Midfielder,80.1
+46,Creative Midfielder,4,Midfielder,63.1
+50,Creative Midfielder,4,Midfielder,33.2
+52,Creative Midfielder,4,Midfielder,48.8
+58,Creative Midfielder,4,Midfielder,58.7
+63,Creative Midfielder,4,Midfielder,40.3
+67,Creative Midfielder,4,Midfielder,43.6
+68,Creative Midfielder,4,Midfielder,28.3
+79,Creative Midfielder,4,Midfielder,81.7
+87,Creative Midfielder,4,Midfielder,53.6
+89,Creative Midfielder,4,Midfielder,59.8
+91,Creative Midfielder,4,Midfielder,41.1
+92,Creative Midfielder,4,Midfielder,45.7
+97,Creative Midfielder,4,Midfielder,40.4
+99,Creative Midfielder,4,Midfielder,57.2
+104,Creative Midfielder,4,Midfielder,67.9
+106,Creative Midfielder,4,Midfielder,66.9
+110,Creative Midfielder,4,Midfielder,47.3
+123,Creative Midfielder,4,Midfielder,77.9
+125,Creative Midfielder,4,Midfielder,30.7
+136,Creative Midfielder,4,Midfielder,31.9
+138,Creative Midfielder,4,Midfielder,30.0
+143,Creative Midfielder,4,Midfielder,66.4
+144,Creative Midfielder,4,Midfielder,26.6
+145,Creative Midfielder,4,Midfielder,49.3
+146,Creative Midfielder,4,Midfielder,45.8
+153,Creative Midfielder,4,Midfielder,64.5
+158,Creative Midfielder,4,Midfielder,43.7
+161,Creative Midfielder,4,Midfielder,20.3
+164,Creative Midfielder,4,Midfielder,26.4
+167,Creative Midfielder,4,Midfielder,81.4
+170,Creative Midfielder,4,Midfielder,70.6
+175,Creative Midfielder,4,Midfielder,54.0
+178,Creative Midfielder,4,Midfielder,74.7
+179,Creative Midfielder,4,Midfielder,81.2
+185,Creative Midfielder,4,Midfielder,53.8
+188,Creative Midfielder,4,Midfielder,39.9
+192,Creative Midfielder,4,Midfielder,57.5
+194,Creative Midfielder,4,Midfielder,52.4
+198,Creative Midfielder,4,Midfielder,16.7
+199,Creative Midfielder,4,Midfielder,37.1
+201,Creative Midfielder,4,Midfielder,27.0
+203,Creative Midfielder,4,Midfielder,63.9
+204,Creative Midfielder,4,Midfielder,24.7
+208,Creative Midfielder,4,Midfielder,88.4
+214,Creative Midfielder,4,Midfielder,71.4
+219,Creative Midfielder,4,Midfielder,60.5
+222,Creative Midfielder,4,Midfielder,85.4
+228,Creative Midfielder,4,Midfielder,73.8
+229,Creative Midfielder,4,Midfielder,38.6
+230,Creative Midfielder,4,Midfielder,65.0
+234,Creative Midfielder,4,Midfielder,41.6
+239,Creative Midfielder,4,Midfielder,13.5
+240,Creative Midfielder,4,Midfielder,33.0
+244,Creative Midfielder,4,Midfielder,81.9
+247,Creative Midfielder,4,Midfielder,64.3
+252,Creative Midfielder,4,Midfielder,57.5
+258,Creative Midfielder,4,Midfielder,36.2
+264,Creative Midfielder,4,Midfielder,40.0
+269,Creative Midfielder,4,Midfielder,73.7
+273,Creative Midfielder,4,Midfielder,36.9
+275,Creative Midfielder,4,Midfielder,21.4
+276,Creative Midfielder,4,Midfielder,13.5
+279,Creative Midfielder,4,Midfielder,20.6
+286,Creative Midfielder,4,Midfielder,60.7
+288,Creative Midfielder,4,Midfielder,53.2
+292,Creative Midfielder,4,Midfielder,32.4
+294,Creative Midfielder,4,Midfielder,16.2
+304,Creative Midfielder,4,Midfielder,87.8
+306,Creative Midfielder,4,Midfielder,50.9
+308,Creative Midfielder,4,Midfielder,48.0
+310,Creative Midfielder,4,Midfielder,54.5
+311,Creative Midfielder,4,Midfielder,44.5
+313,Creative Midfielder,4,Midfielder,31.3
+315,Creative Midfielder,4,Midfielder,62.8
+323,Creative Midfielder,4,Midfielder,19.2
+327,Creative Midfielder,4,Midfielder,45.9
+328,Creative Midfielder,4,Midfielder,34.2
+330,Creative Midfielder,4,Midfielder,30.8
+335,Creative Midfielder,4,Midfielder,77.0
+338,Creative Midfielder,4,Midfielder,29.6
+3,Goal Scorer,5,Forward,54.1
+4,Goal Scorer,5,Forward,11.5
+5,Goal Scorer,5,Forward,63.1
+11,Goal Scorer,5,Forward,14.7
+18,Goal Scorer,5,Forward,63.6
+21,Goal Scorer,5,Forward,52.2
+23,Goal Scorer,5,Forward,47.5
+24,Goal Scorer,5,Forward,44.1
+28,Goal Scorer,5,Forward,72.5
+43,Goal Scorer,5,Forward,40.4
+44,Goal Scorer,5,Forward,75.4
+49,Goal Scorer,5,Forward,54.8
+54,Goal Scorer,5,Forward,54.8
+61,Goal Scorer,5,Forward,67.4
+64,Goal Scorer,5,Forward,55.6
+69,Goal Scorer,5,Forward,36.8
+70,Goal Scorer,5,Forward,66.1
+71,Goal Scorer,5,Forward,26.0
+75,Goal Scorer,5,Forward,59.5
+77,Goal Scorer,5,Forward,31.7
+81,Goal Scorer,5,Forward,33.6
+95,Goal Scorer,5,Forward,37.4
+100,Goal Scorer,5,Forward,41.2
+103,Goal Scorer,5,Forward,85.5
+111,Goal Scorer,5,Forward,31.3
+112,Goal Scorer,5,Forward,76.4
+113,Goal Scorer,5,Forward,54.1
+114,Goal Scorer,5,Forward,51.7
+124,Goal Scorer,5,Forward,72.3
+126,Goal Scorer,5,Forward,25.5
+129,Goal Scorer,5,Forward,17.6
+131,Goal Scorer,5,Forward,74.1
+133,Goal Scorer,5,Forward,56.2
+137,Goal Scorer,5,Forward,40.8
+141,Goal Scorer,5,Forward,54.3
+142,Goal Scorer,5,Forward,60.5
+152,Goal Scorer,5,Forward,24.9
+156,Goal Scorer,5,Forward,35.0
+159,Goal Scorer,5,Forward,22.5
+162,Goal Scorer,5,Forward,60.4
+163,Goal Scorer,5,Forward,71.0
+169,Goal Scorer,5,Forward,25.9
+174,Goal Scorer,5,Forward,65.4
+176,Goal Scorer,5,Forward,76.1
+177,Goal Scorer,5,Forward,84.7
+183,Goal Scorer,5,Forward,46.9
+184,Goal Scorer,5,Forward,87.1
+193,Goal Scorer,5,Forward,53.3
+195,Goal Scorer,5,Forward,65.2
+210,Goal Scorer,5,Forward,94.5
+211,Goal Scorer,5,Forward,21.0
+215,Goal Scorer,5,Forward,30.2
+221,Goal Scorer,5,Forward,76.4
+225,Goal Scorer,5,Forward,38.0
+227,Goal Scorer,5,Forward,32.7
+236,Goal Scorer,5,Forward,35.1
+238,Goal Scorer,5,Forward,57.1
+242,Goal Scorer,5,Forward,92.6
+243,Goal Scorer,5,Forward,48.4
+245,Goal Scorer,5,Forward,93.3
+250,Goal Scorer,5,Forward,24.9
+256,Goal Scorer,5,Forward,13.0
+261,Goal Scorer,5,Forward,30.8
+262,Goal Scorer,5,Forward,49.7
+263,Goal Scorer,5,Forward,83.8
+277,Goal Scorer,5,Forward,64.2
+284,Goal Scorer,5,Forward,20.0
+291,Goal Scorer,5,Forward,71.4
+297,Goal Scorer,5,Forward,33.6
+299,Goal Scorer,5,Forward,31.1
+303,Goal Scorer,5,Forward,71.8
+309,Goal Scorer,5,Forward,80.2
+316,Goal Scorer,5,Forward,65.7
+319,Goal Scorer,5,Forward,9.6
+320,Goal Scorer,5,Forward,45.2
+321,Goal Scorer,5,Forward,27.2
+326,Goal Scorer,5,Forward,52.1
+331,Goal Scorer,5,Forward,71.2
+336,Goal Scorer,5,Forward,15.6
+3,Creative Forward,6,Forward,51.4
+4,Creative Forward,6,Forward,47.1
+5,Creative Forward,6,Forward,29.4
+11,Creative Forward,6,Forward,74.8
+18,Creative Forward,6,Forward,85.3
+21,Creative Forward,6,Forward,28.2
+23,Creative Forward,6,Forward,81.3
+24,Creative Forward,6,Forward,77.9
+28,Creative Forward,6,Forward,53.0
+43,Creative Forward,6,Forward,70.8
+44,Creative Forward,6,Forward,53.9
+49,Creative Forward,6,Forward,71.1
+54,Creative Forward,6,Forward,36.5
+61,Creative Forward,6,Forward,39.9
+64,Creative Forward,6,Forward,28.2
+69,Creative Forward,6,Forward,27.2
+70,Creative Forward,6,Forward,6.8
+71,Creative Forward,6,Forward,38.5
+75,Creative Forward,6,Forward,67.3
+77,Creative Forward,6,Forward,76.5
+81,Creative Forward,6,Forward,51.1
+95,Creative Forward,6,Forward,23.8
+100,Creative Forward,6,Forward,20.8
+103,Creative Forward,6,Forward,90.7
+111,Creative Forward,6,Forward,68.7
+112,Creative Forward,6,Forward,55.7
+113,Creative Forward,6,Forward,75.3
+114,Creative Forward,6,Forward,71.8
+124,Creative Forward,6,Forward,39.5
+126,Creative Forward,6,Forward,40.3
+129,Creative Forward,6,Forward,48.3
+131,Creative Forward,6,Forward,96.7
+133,Creative Forward,6,Forward,22.8
+137,Creative Forward,6,Forward,28.3
+141,Creative Forward,6,Forward,25.2
+142,Creative Forward,6,Forward,21.0
+152,Creative Forward,6,Forward,61.8
+156,Creative Forward,6,Forward,25.7
+159,Creative Forward,6,Forward,53.2
+162,Creative Forward,6,Forward,11.3
+163,Creative Forward,6,Forward,18.0
+169,Creative Forward,6,Forward,60.9
+174,Creative Forward,6,Forward,68.6
+176,Creative Forward,6,Forward,64.0
+177,Creative Forward,6,Forward,59.0
+183,Creative Forward,6,Forward,77.3
+184,Creative Forward,6,Forward,77.7
+193,Creative Forward,6,Forward,20.2
+195,Creative Forward,6,Forward,16.8
+210,Creative Forward,6,Forward,31.5
+211,Creative Forward,6,Forward,70.5
+215,Creative Forward,6,Forward,98.4
+221,Creative Forward,6,Forward,80.3
+225,Creative Forward,6,Forward,52.7
+227,Creative Forward,6,Forward,56.7
+236,Creative Forward,6,Forward,46.3
+238,Creative Forward,6,Forward,25.3
+242,Creative Forward,6,Forward,45.8
+243,Creative Forward,6,Forward,74.4
+245,Creative Forward,6,Forward,25.1
+250,Creative Forward,6,Forward,78.7
+256,Creative Forward,6,Forward,31.6
+261,Creative Forward,6,Forward,55.1
+262,Creative Forward,6,Forward,54.0
+263,Creative Forward,6,Forward,14.0
+277,Creative Forward,6,Forward,37.5
+284,Creative Forward,6,Forward,34.8
+291,Creative Forward,6,Forward,34.7
+297,Creative Forward,6,Forward,67.4
+299,Creative Forward,6,Forward,70.5
+303,Creative Forward,6,Forward,75.9
+309,Creative Forward,6,Forward,32.3
+316,Creative Forward,6,Forward,44.4
+319,Creative Forward,6,Forward,62.9
+320,Creative Forward,6,Forward,30.1
+321,Creative Forward,6,Forward,60.4
+326,Creative Forward,6,Forward,37.6
+331,Creative Forward,6,Forward,61.5
+336,Creative Forward,6,Forward,92.0

@@ -20,6 +20,14 @@ The project currently covers:
 
 > ScoutVision is a decision-support project. Statistical output should complement video scouting, tactical analysis, medical review, character assessment, and financial due diligence.
 
+## Power BI dashboard
+
+The [`powerbi-dashboard`](powerbi-dashboard/) folder holds a four-page Power BI version of ScoutVision: a league overview, a scouting board, role leaderboards and a player profile, with cleaned star-schema data, DAX measures, a theme and a step-by-step build guide.
+
+**[Open the interactive demo](https://sahilwalawalkar.github.io/FootballScoutingAI/)**
+
+![ScoutVision Power BI scouting board](powerbi-dashboard/screenshots/02-scouting-board.png)
+
 ## Product highlights
 
 ### Command center
@@ -71,6 +79,7 @@ FootballScoutingAI/
 │   └── config.toml
 ├── app/
 │   └── app.py
+├── powerbi-dashboard/
 ├── data/
 │   ├── processed/
 │   └── raw/
